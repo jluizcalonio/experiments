@@ -1,0 +1,39 @@
+usuário IN PROGRESS
+Falta integrar com o banco de dados
+
+cartão IN PROGRESS
+Falta integrar com o banco de dados
+
+banco de dados
+mySQL OK
+
+Tutorial para MySQL
+
+Vá seguindo as etapas
+
+1. Criar o banco de dados OK
+2. Criar tabela usuarios OK
+3. Inserir dados de exemplo para testar OK
+4. Corrigir quaisquer erros que surgirem no passo anterior OK
+5. Atualizar alguns parâmetros de alguns dados no banco de dados: OK
+    5.1. Transformar o dado CPF em UNIQUE OK
+    5.2. Transformar o dado CONTA em UNIQUE OK
+6. Corrigir o formato da data_nasc (atualmente está como AAAA-MM-DD e o certo é DD-MM-AAAA) OK
+Solução:
+https://stackoverflow.com/questions/8338031/mysql-setup-the-format-of-datetime-to-dd-mm-yyyy-hhmmss-when-creating-a-tab
+You can store only this type, but you can use one of the many time format functions to change it, when you need to display it.
+For example, one of those functions is the DATE_FORMAT, which can be used like so:
+SELECT DATE_FORMAT(column_name, '%m/%d/%Y %H:%i') FROM tablename
+
+7. Trabalhar na função gerar_numero do arquivo cartao.py
+8. Criar uma tabela cartoes no sistema.
+
+adicionar as foreign keys
+
+Reveja o video sobre chave estrangeira:
+https://www.youtube.com/watch?v=paZNDJAPT4E
+
+interface
+Tkinter
+
+NÃO ESQUEÇA DE RETIRAR SUAS CREDENCIAIS ANTES DE ENVIAR PARA O GITHUB!

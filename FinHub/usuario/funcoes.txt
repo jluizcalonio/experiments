@@ -1,0 +1,27 @@
+Classe usuário
+** Métodos **
+criar_conta - pass
+
+formatar data - colocar a data de nascimento no formato correto
+OK
+
+validar_saldo REMOVE
+
+depositar OK
+
+sacar OK
+sacar (valor maior q saldo) OK
+
+transferir OK
+transferir (valor maior q saldo) OK
+
+adicionar_transacao OK
+
+consultar_extrato OK
+consultar_extrato (sem nenhuma operação) OK
+
+consultar_saldo OK
+
+encerrar_conta OK
+obs: vai ter que bloquear as funcionalidades da interface para o usuário
+caso a conta esteja inativa

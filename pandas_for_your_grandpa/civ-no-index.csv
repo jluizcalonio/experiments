@@ -1,0 +1,1001 @@
+id,civtype,leader,religion,slavepop,freepop,noblepop,poptrait,prosperity,military,special,destiny
+0,feudal,diplomatic,dualistic,22249,2583,818,lazy,average,weak,helped by the other side,regional power
+1,feudal,businessperson,pagan,53571,6156,86,docile,flourishing,average,powerful horses,ruins
+2,tribal,businessperson,shamanic,58825,7057,654,docile,poor,strong,helped by the other side,insignificant
+3,tribal,religious,dualistic,92361,189,709,industrious,poor,strong,malefic forces,empire
+4,feudal,warmonger,pagan,73699,5670,765,agrarian,destitute,average,hidden relics,insignificant
+5,feudal,warmonger,pantheistic,76251,1957,658,agrarian,flourishing,strong,access to precious metals,insignificant
+6,tribal,diplomatic,demonic,76770,6866,482,industrious,flourishing,weak,access to precious metals,ruins
+7,feudal,religious,pantheistic,32907,2841,519,industrious,rich,strong,heroic leader,assimilated
+8,republic,warmonger,shamanic,55292,9818,564,docile,average,weak,mercenary traditions,minor vassal
+9,feudal,warmonger,pagan,32737,9690,582,docile,destitute,strong,access to precious metals,assimilated
+10,tribal,warmonger,pantheistic,71013,9981,355,industrious,rich,strong,mercenary traditions,center of learning
+11,feudal,businessperson,shamanic,10916,1649,823,agrarian,rich,weak,access to precious metals,assimilated
+12,feudal,religious,dualistic,33450,9821,690,urban,destitute,average,mercenary traditions,assimilated
+13,nomadic,religious,pagan,7618,6491,174,docile,flourishing,strong,powerful horses,center of learning
+14,tribal,religious,dualistic,12792,2077,828,industrious,flourishing,weak,helped by the other side,empire
+15,feudal,shadow,dualistic,53898,6012,715,lazy,rich,strong,heroic leader,assimilated
+16,nomadic,businessperson,pantheistic,70017,4400,907,lazy,average,weak,access to precious metals,minor vassal
+17,republic,businessperson,demonic,56277,8026,927,lazy,rich,average,powerful horses,regional power
+18,feudal,shadow,demonic,89189,1639,419,agrarian,flourishing,weak,helped by the other side,insignificant
+19,feudal,diplomatic,dualistic,82143,7614,738,urban,poor,average,powerful horses,regional power
+20,tribal,diplomatic,shamanic,40922,3898,904,agitators,poor,average,malefic forces,minor vassal
+21,feudal,religious,pantheistic,57023,6173,730,agitators,average,weak,access to precious metals,empire
+22,feudal,diplomatic,demonic,96242,5638,168,docile,average,strong,malefic forces,empire
+23,feudal,diplomatic,pantheistic,16021,30,313,agrarian,flourishing,strong,heroic leader,empire
+24,republic,warmonger,dualistic,74221,8493,641,industrious,poor,average,malefic forces,ruins
+25,nomadic,religious,pantheistic,326,776,978,agitators,flourishing,average,helped by the other side,center of learning
+26,feudal,religious,dualistic,10785,3791,175,industrious,destitute,weak,access to precious metals,empire
+27,feudal,businessperson,dualistic,92462,4912,365,urban,poor,strong,hidden relics,insignificant
+28,republic,warmonger,demonic,98419,1163,456,urban,flourishing,weak,helped by the other side,center of learning
+29,tribal,diplomatic,pantheistic,4044,5061,828,agrarian,rich,strong,powerful horses,empire
+30,tribal,shadow,dualistic,28591,3762,747,industrious,poor,weak,access to precious metals,center of learning
+31,republic,shadow,demonic,25240,4834,170,agitators,flourishing,strong,heroic leader,insignificant
+32,feudal,businessperson,dualistic,62789,5574,743,docile,destitute,strong,access to precious metals,ruins
+33,feudal,businessperson,demonic,62588,9644,86,agitators,rich,strong,malefic forces,empire
+34,republic,businessperson,dualistic,3446,6466,517,industrious,destitute,average,hidden relics,empire
+35,republic,religious,dualistic,94984,7174,61,agitators,poor,average,heroic leader,ruins
+36,republic,businessperson,pagan,72931,3265,1,agrarian,poor,weak,malefic forces,ruins
+37,nomadic,businessperson,pantheistic,84713,1834,428,industrious,rich,weak,access to precious metals,center of learning
+38,nomadic,warmonger,dualistic,23362,1459,462,docile,poor,average,powerful horses,assimilated
+39,feudal,shadow,dualistic,84800,7488,125,lazy,poor,strong,heroic leader,assimilated
+40,republic,religious,dualistic,3486,4400,140,agitators,flourishing,average,mercenary traditions,assimilated
+41,nomadic,shadow,demonic,86339,4821,606,industrious,flourishing,strong,access to precious metals,minor vassal
+42,feudal,religious,pantheistic,92113,6620,122,docile,average,weak,heroic leader,assimilated
+43,nomadic,businessperson,shamanic,34026,7605,182,industrious,rich,strong,hidden relics,center of learning
+44,nomadic,diplomatic,pagan,99581,8411,424,agrarian,destitute,average,heroic leader,empire
+45,nomadic,diplomatic,pantheistic,60459,650,293,lazy,poor,average,malefic forces,assimilated
+46,nomadic,religious,demonic,52160,1158,796,industrious,average,strong,mercenary traditions,ruins
+47,feudal,shadow,dualistic,55274,3622,442,lazy,destitute,strong,malefic forces,minor vassal
+48,nomadic,businessperson,pantheistic,12266,8057,736,docile,average,weak,helped by the other side,regional power
+49,feudal,religious,dualistic,9143,1754,224,urban,poor,weak,powerful horses,regional power
+50,feudal,warmonger,demonic,48936,2473,805,industrious,rich,weak,hidden relics,minor vassal
+51,feudal,religious,dualistic,8982,3766,960,lazy,poor,weak,access to precious metals,minor vassal
+52,tribal,shadow,pantheistic,64652,8875,529,lazy,rich,weak,powerful horses,regional power
+53,tribal,businessperson,dualistic,3320,1392,109,lazy,poor,strong,mercenary traditions,empire
+54,nomadic,religious,demonic,98201,5358,260,agitators,rich,weak,helped by the other side,insignificant
+55,feudal,businessperson,demonic,85915,5972,813,agrarian,poor,weak,heroic leader,assimilated
+56,republic,shadow,pantheistic,46409,4770,975,urban,poor,average,malefic forces,assimilated
+57,republic,warmonger,dualistic,84696,6425,913,agitators,rich,weak,malefic forces,minor vassal
+58,nomadic,warmonger,demonic,87269,1756,908,agitators,flourishing,average,access to precious metals,assimilated
+59,nomadic,businessperson,pantheistic,16002,5106,460,lazy,average,weak,access to precious metals,empire
+60,nomadic,warmonger,dualistic,29559,1676,380,lazy,flourishing,average,hidden relics,minor vassal
+61,tribal,shadow,shamanic,49727,3697,392,docile,rich,weak,access to precious metals,ruins
+62,nomadic,religious,shamanic,29848,5322,853,industrious,rich,weak,helped by the other side,ruins
+63,nomadic,diplomatic,demonic,65365,8673,684,lazy,flourishing,weak,heroic leader,assimilated
+64,nomadic,warmonger,dualistic,85023,5530,756,agitators,flourishing,average,helped by the other side,insignificant
+65,feudal,shadow,dualistic,57899,400,49,docile,poor,weak,helped by the other side,assimilated
+66,republic,businessperson,shamanic,86246,6839,630,docile,flourishing,weak,hidden relics,assimilated
+67,nomadic,diplomatic,pagan,79173,1443,565,agrarian,rich,weak,access to precious metals,empire
+68,feudal,shadow,demonic,50752,8762,612,lazy,average,weak,access to precious metals,insignificant
+69,feudal,shadow,pantheistic,14622,2516,120,agitators,destitute,strong,heroic leader,insignificant
+70,nomadic,diplomatic,shamanic,93952,4457,8,docile,flourishing,average,helped by the other side,ruins
+71,tribal,warmonger,pantheistic,84398,9195,107,urban,poor,weak,mercenary traditions,center of learning
+72,republic,shadow,pagan,38751,2940,221,docile,flourishing,average,malefic forces,regional power
+73,republic,religious,dualistic,4660,4167,878,industrious,destitute,strong,hidden relics,regional power
+74,republic,religious,dualistic,79442,6867,647,urban,average,average,hidden relics,insignificant
+75,nomadic,warmonger,dualistic,41967,93,75,docile,rich,average,hidden relics,assimilated
+76,feudal,businessperson,shamanic,47124,7264,732,agrarian,average,strong,mercenary traditions,assimilated
+77,nomadic,diplomatic,pagan,40132,3853,303,docile,average,strong,helped by the other side,minor vassal
+78,nomadic,diplomatic,shamanic,49131,3714,887,docile,average,strong,mercenary traditions,regional power
+79,tribal,warmonger,pagan,88241,9921,660,lazy,rich,strong,helped by the other side,empire
+80,nomadic,warmonger,dualistic,46809,4041,396,lazy,poor,average,access to precious metals,empire
+81,tribal,religious,pagan,77079,6440,527,docile,destitute,weak,mercenary traditions,empire
+82,republic,diplomatic,pagan,12777,5577,936,lazy,poor,weak,helped by the other side,regional power
+83,tribal,religious,pantheistic,2722,4468,506,urban,rich,weak,heroic leader,assimilated
+84,feudal,businessperson,demonic,31411,1460,704,docile,average,weak,powerful horses,assimilated
+85,republic,warmonger,shamanic,84850,4599,305,docile,poor,average,mercenary traditions,empire
+86,tribal,diplomatic,pagan,19392,8137,228,urban,average,strong,heroic leader,regional power
+87,republic,warmonger,pagan,94620,1561,894,agitators,rich,weak,mercenary traditions,regional power
+88,feudal,warmonger,shamanic,72148,1912,536,agrarian,flourishing,weak,mercenary traditions,insignificant
+89,republic,religious,pantheistic,33428,2478,994,agitators,average,average,heroic leader,assimilated
+90,nomadic,religious,dualistic,91094,3283,862,industrious,average,weak,powerful horses,insignificant
+91,republic,diplomatic,pantheistic,67968,8428,855,industrious,average,average,hidden relics,ruins
+92,nomadic,religious,dualistic,66069,9755,270,agrarian,flourishing,strong,access to precious metals,empire
+93,tribal,diplomatic,pagan,4953,4145,903,industrious,destitute,average,hidden relics,ruins
+94,feudal,diplomatic,shamanic,78380,4595,304,agrarian,average,average,heroic leader,insignificant
+95,republic,diplomatic,pagan,52770,8538,294,agrarian,flourishing,strong,hidden relics,minor vassal
+96,republic,businessperson,shamanic,27912,8859,180,lazy,destitute,weak,powerful horses,center of learning
+97,nomadic,diplomatic,pagan,63940,3255,312,docile,destitute,weak,mercenary traditions,minor vassal
+98,nomadic,warmonger,pagan,40539,8430,956,agrarian,flourishing,weak,hidden relics,center of learning
+99,tribal,businessperson,shamanic,39025,334,130,agrarian,rich,strong,mercenary traditions,insignificant
+100,tribal,shadow,pantheistic,59158,3806,927,agrarian,flourishing,average,access to precious metals,insignificant
+101,tribal,shadow,pagan,39688,137,952,agrarian,average,strong,malefic forces,regional power
+102,republic,religious,pantheistic,43471,6105,530,agitators,destitute,average,helped by the other side,center of learning
+103,republic,shadow,dualistic,19754,2275,584,agrarian,flourishing,strong,access to precious metals,ruins
+104,tribal,shadow,shamanic,48299,8497,734,industrious,rich,strong,hidden relics,insignificant
+105,nomadic,businessperson,pagan,62115,1629,505,industrious,flourishing,weak,malefic forces,ruins
+106,feudal,shadow,demonic,50758,1378,957,docile,poor,weak,helped by the other side,minor vassal
+107,nomadic,religious,pagan,40452,9730,367,urban,flourishing,weak,malefic forces,minor vassal
+108,feudal,diplomatic,pagan,39006,233,250,industrious,average,weak,heroic leader,minor vassal
+109,tribal,shadow,shamanic,56356,8372,282,docile,rich,weak,helped by the other side,ruins
+110,republic,diplomatic,dualistic,30545,3642,704,lazy,rich,strong,mercenary traditions,ruins
+111,feudal,businessperson,pantheistic,73115,1263,79,agrarian,destitute,average,mercenary traditions,minor vassal
+112,tribal,businessperson,pantheistic,70612,130,919,agrarian,average,weak,access to precious metals,empire
+113,nomadic,warmonger,pagan,19017,5770,487,docile,rich,average,hidden relics,regional power
+114,feudal,businessperson,pagan,31657,8932,532,agrarian,average,average,mercenary traditions,empire
+115,feudal,businessperson,shamanic,27541,745,935,urban,rich,average,access to precious metals,empire
+116,nomadic,diplomatic,dualistic,20770,5727,111,industrious,average,average,hidden relics,ruins
+117,republic,warmonger,demonic,69827,2897,751,urban,rich,weak,mercenary traditions,empire
+118,nomadic,shadow,demonic,13233,1512,361,industrious,average,average,malefic forces,center of learning
+119,republic,warmonger,pagan,216,9215,860,agitators,average,weak,helped by the other side,center of learning
+120,republic,shadow,demonic,54841,7594,551,agitators,rich,strong,helped by the other side,minor vassal
+121,nomadic,shadow,pagan,33747,9499,319,urban,flourishing,average,helped by the other side,ruins
+122,feudal,warmonger,pantheistic,29633,4200,482,lazy,poor,strong,heroic leader,center of learning
+123,tribal,shadow,dualistic,11335,704,372,industrious,poor,strong,heroic leader,minor vassal
+124,republic,shadow,pagan,20195,1505,197,industrious,poor,strong,mercenary traditions,assimilated
+125,tribal,shadow,shamanic,28380,2858,721,urban,flourishing,weak,mercenary traditions,minor vassal
+126,nomadic,shadow,demonic,85227,3128,962,urban,rich,strong,hidden relics,empire
+127,republic,religious,dualistic,29521,2741,721,agitators,rich,average,powerful horses,assimilated
+128,feudal,businessperson,pantheistic,58853,3264,813,docile,flourishing,average,mercenary traditions,insignificant
+129,nomadic,shadow,dualistic,45596,6798,141,agrarian,destitute,average,malefic forces,assimilated
+130,nomadic,diplomatic,dualistic,10144,8886,290,urban,poor,weak,powerful horses,insignificant
+131,republic,religious,demonic,82157,9087,611,docile,average,weak,hidden relics,empire
+132,republic,diplomatic,demonic,58365,8067,677,agrarian,destitute,strong,mercenary traditions,regional power
+133,feudal,warmonger,pagan,14538,8545,188,industrious,flourishing,average,access to precious metals,minor vassal
+134,feudal,shadow,pagan,98785,374,749,agrarian,destitute,weak,powerful horses,ruins
+135,tribal,diplomatic,dualistic,90038,1094,515,industrious,destitute,average,heroic leader,minor vassal
+136,feudal,businessperson,pantheistic,46004,1740,72,urban,destitute,weak,access to precious metals,center of learning
+137,feudal,religious,shamanic,82070,3713,942,docile,average,strong,helped by the other side,empire
+138,republic,religious,dualistic,98056,550,860,docile,destitute,strong,heroic leader,regional power
+139,feudal,diplomatic,shamanic,72376,5145,505,docile,rich,average,helped by the other side,assimilated
+140,tribal,shadow,pagan,7302,7982,707,urban,poor,strong,powerful horses,insignificant
+141,tribal,warmonger,dualistic,5896,8699,104,urban,average,weak,malefic forces,regional power
+142,tribal,diplomatic,dualistic,10146,9450,330,docile,average,strong,hidden relics,ruins
+143,nomadic,shadow,dualistic,87524,1344,355,industrious,average,strong,access to precious metals,regional power
+144,tribal,religious,shamanic,67335,65,962,agrarian,average,average,powerful horses,assimilated
+145,nomadic,religious,pantheistic,63226,5593,400,industrious,destitute,strong,malefic forces,regional power
+146,tribal,businessperson,pagan,29873,5870,891,agrarian,flourishing,strong,heroic leader,insignificant
+147,feudal,religious,pantheistic,84217,161,937,agitators,poor,weak,mercenary traditions,ruins
+148,nomadic,warmonger,dualistic,80473,6770,299,industrious,poor,strong,access to precious metals,empire
+149,tribal,warmonger,demonic,81744,8240,633,agitators,poor,strong,powerful horses,insignificant
+150,feudal,businessperson,pagan,74378,3284,281,industrious,flourishing,strong,heroic leader,empire
+151,tribal,businessperson,pagan,82881,8505,112,lazy,flourishing,average,malefic forces,empire
+152,tribal,religious,dualistic,71108,2138,868,urban,flourishing,strong,hidden relics,empire
+153,republic,warmonger,shamanic,14058,5340,686,docile,flourishing,weak,hidden relics,insignificant
+154,tribal,warmonger,demonic,24624,4176,485,docile,rich,average,mercenary traditions,ruins
+155,nomadic,shadow,pagan,58559,1771,343,lazy,average,average,malefic forces,assimilated
+156,feudal,shadow,shamanic,86149,1784,612,lazy,average,weak,malefic forces,assimilated
+157,nomadic,warmonger,pagan,58858,5887,421,industrious,rich,weak,mercenary traditions,ruins
+158,feudal,warmonger,dualistic,75828,3492,328,lazy,average,average,access to precious metals,insignificant
+159,feudal,religious,pagan,38345,6881,536,lazy,average,strong,access to precious metals,minor vassal
+160,feudal,religious,shamanic,39645,7176,958,agitators,average,strong,powerful horses,regional power
+161,feudal,diplomatic,dualistic,36048,2156,303,agrarian,flourishing,strong,heroic leader,empire
+162,feudal,diplomatic,shamanic,41033,152,218,agrarian,destitute,strong,access to precious metals,empire
+163,tribal,religious,demonic,26331,2860,739,agitators,flourishing,average,powerful horses,empire
+164,feudal,warmonger,dualistic,6491,7025,388,agrarian,average,average,mercenary traditions,minor vassal
+165,republic,shadow,pagan,16708,5978,895,lazy,average,strong,powerful horses,empire
+166,republic,shadow,shamanic,73332,3434,390,agrarian,average,strong,heroic leader,empire
+167,nomadic,religious,pagan,63651,9209,700,lazy,poor,weak,malefic forces,minor vassal
+168,tribal,warmonger,pantheistic,35620,2220,311,docile,flourishing,average,helped by the other side,insignificant
+169,nomadic,shadow,demonic,27885,6402,383,lazy,destitute,strong,hidden relics,empire
+170,feudal,religious,demonic,62749,3051,198,agitators,rich,strong,powerful horses,empire
+171,nomadic,shadow,pantheistic,68882,4619,757,lazy,destitute,average,helped by the other side,ruins
+172,nomadic,warmonger,demonic,96394,199,738,lazy,poor,strong,malefic forces,center of learning
+173,nomadic,religious,pantheistic,41847,1964,949,docile,poor,weak,hidden relics,empire
+174,tribal,religious,demonic,8079,6170,270,industrious,rich,weak,powerful horses,assimilated
+175,nomadic,religious,pantheistic,65913,1189,5,agrarian,flourishing,average,hidden relics,assimilated
+176,republic,religious,dualistic,42871,8681,510,agrarian,average,weak,malefic forces,center of learning
+177,republic,warmonger,dualistic,1372,6684,941,docile,rich,strong,powerful horses,minor vassal
+178,nomadic,shadow,demonic,91168,3568,513,docile,destitute,weak,heroic leader,insignificant
+179,feudal,businessperson,dualistic,23461,8718,685,agitators,average,weak,powerful horses,insignificant
+180,republic,warmonger,demonic,51365,5448,881,urban,destitute,average,mercenary traditions,empire
+181,nomadic,religious,shamanic,62412,5709,963,urban,rich,average,access to precious metals,empire
+182,republic,diplomatic,dualistic,45760,2418,718,agrarian,average,average,malefic forces,insignificant
+183,feudal,diplomatic,shamanic,77066,7701,780,agitators,flourishing,average,heroic leader,insignificant
+184,nomadic,warmonger,pantheistic,35894,6066,347,docile,average,weak,hidden relics,regional power
+185,republic,businessperson,dualistic,88100,3777,559,docile,poor,average,hidden relics,assimilated
+186,republic,shadow,demonic,24332,2165,494,industrious,average,average,malefic forces,minor vassal
+187,nomadic,religious,dualistic,11952,9030,827,agitators,flourishing,average,powerful horses,empire
+188,nomadic,businessperson,demonic,51197,4505,114,industrious,poor,average,powerful horses,insignificant
+189,nomadic,warmonger,dualistic,5378,2069,293,agrarian,poor,weak,heroic leader,center of learning
+190,nomadic,businessperson,pagan,59706,3863,844,urban,rich,weak,heroic leader,empire
+191,nomadic,diplomatic,shamanic,48928,7437,975,industrious,flourishing,strong,access to precious metals,assimilated
+192,feudal,warmonger,dualistic,32857,4405,71,lazy,destitute,average,hidden relics,regional power
+193,nomadic,warmonger,pantheistic,43984,6137,871,agrarian,rich,average,powerful horses,ruins
+194,feudal,warmonger,demonic,61932,6731,645,urban,flourishing,strong,powerful horses,regional power
+195,feudal,warmonger,shamanic,59241,4997,425,urban,average,average,heroic leader,minor vassal
+196,feudal,businessperson,pantheistic,88254,780,751,industrious,flourishing,weak,hidden relics,ruins
+197,feudal,shadow,shamanic,3133,9371,753,urban,destitute,average,heroic leader,assimilated
+198,republic,warmonger,shamanic,72965,1882,569,docile,average,weak,mercenary traditions,ruins
+199,nomadic,religious,shamanic,61864,3262,21,lazy,poor,weak,malefic forces,empire
+200,tribal,diplomatic,demonic,8189,9554,342,docile,flourishing,average,heroic leader,regional power
+201,tribal,shadow,pantheistic,63331,7352,52,agitators,poor,strong,malefic forces,minor vassal
+202,republic,warmonger,demonic,61568,2840,346,agrarian,flourishing,weak,mercenary traditions,assimilated
+203,republic,diplomatic,dualistic,8368,9567,693,industrious,average,strong,mercenary traditions,insignificant
+204,feudal,businessperson,pagan,35082,3298,251,agrarian,average,strong,malefic forces,regional power
+205,republic,warmonger,shamanic,40822,3392,873,agitators,rich,average,mercenary traditions,empire
+206,nomadic,religious,pagan,10295,8829,668,urban,flourishing,strong,heroic leader,minor vassal
+207,republic,businessperson,dualistic,53639,5974,513,agrarian,destitute,weak,malefic forces,ruins
+208,nomadic,shadow,pagan,95785,5008,519,lazy,rich,weak,powerful horses,insignificant
+209,republic,warmonger,pantheistic,89850,8207,16,urban,rich,weak,heroic leader,insignificant
+210,nomadic,businessperson,dualistic,75718,6275,682,urban,poor,strong,mercenary traditions,empire
+211,feudal,religious,pagan,27467,4302,410,industrious,average,average,hidden relics,assimilated
+212,feudal,warmonger,dualistic,68956,7019,234,lazy,poor,average,powerful horses,insignificant
+213,feudal,warmonger,demonic,4327,4638,646,docile,rich,average,access to precious metals,insignificant
+214,feudal,diplomatic,demonic,6010,4938,243,industrious,poor,average,mercenary traditions,assimilated
+215,republic,businessperson,shamanic,20671,3819,437,lazy,rich,weak,hidden relics,assimilated
+216,nomadic,diplomatic,dualistic,78833,7743,440,docile,average,average,malefic forces,empire
+217,tribal,shadow,pagan,33205,3677,295,agrarian,flourishing,strong,hidden relics,center of learning
+218,republic,shadow,pagan,78898,897,757,lazy,flourishing,weak,mercenary traditions,insignificant
+219,tribal,diplomatic,shamanic,17959,6432,125,urban,average,average,powerful horses,insignificant
+220,tribal,shadow,shamanic,12020,3944,729,agitators,flourishing,weak,mercenary traditions,ruins
+221,tribal,diplomatic,shamanic,29330,7763,304,docile,flourishing,weak,powerful horses,minor vassal
+222,feudal,warmonger,pantheistic,53641,347,345,agrarian,destitute,strong,heroic leader,empire
+223,tribal,diplomatic,shamanic,39363,8807,425,urban,rich,average,powerful horses,regional power
+224,nomadic,businessperson,pagan,75851,5675,190,lazy,destitute,weak,malefic forces,regional power
+225,tribal,shadow,shamanic,79964,7143,802,lazy,flourishing,weak,access to precious metals,insignificant
+226,feudal,religious,demonic,74966,730,347,lazy,destitute,average,malefic forces,regional power
+227,tribal,diplomatic,pagan,52539,696,388,industrious,flourishing,weak,access to precious metals,minor vassal
+228,republic,religious,demonic,26585,1516,546,industrious,destitute,weak,malefic forces,insignificant
+229,feudal,diplomatic,dualistic,59110,4260,598,lazy,average,average,powerful horses,ruins
+230,republic,warmonger,dualistic,72438,1449,712,agitators,poor,strong,access to precious metals,insignificant
+231,feudal,religious,demonic,74130,3427,918,agitators,average,weak,helped by the other side,regional power
+232,tribal,businessperson,dualistic,11082,7400,401,agitators,flourishing,average,helped by the other side,assimilated
+233,nomadic,warmonger,pantheistic,80749,685,653,docile,poor,strong,mercenary traditions,center of learning
+234,tribal,warmonger,dualistic,87228,5163,662,lazy,poor,weak,malefic forces,regional power
+235,republic,businessperson,demonic,1810,8240,659,industrious,rich,weak,mercenary traditions,insignificant
+236,republic,businessperson,shamanic,91924,5054,10,docile,flourishing,weak,hidden relics,ruins
+237,tribal,diplomatic,pagan,39528,5651,231,agrarian,destitute,weak,heroic leader,center of learning
+238,nomadic,warmonger,pagan,19727,6930,149,docile,destitute,average,hidden relics,regional power
+239,feudal,religious,dualistic,42807,9874,993,agitators,average,average,helped by the other side,center of learning
+240,nomadic,warmonger,pantheistic,11713,4482,995,agitators,poor,strong,mercenary traditions,ruins
+241,republic,religious,dualistic,48591,9414,979,urban,average,weak,mercenary traditions,empire
+242,republic,warmonger,demonic,60514,4581,195,agitators,destitute,strong,mercenary traditions,center of learning
+243,feudal,businessperson,dualistic,95896,5072,161,lazy,flourishing,average,hidden relics,minor vassal
+244,tribal,warmonger,pagan,93321,9435,657,docile,rich,weak,mercenary traditions,assimilated
+245,republic,shadow,pagan,76630,6383,300,agitators,flourishing,strong,hidden relics,ruins
+246,republic,businessperson,shamanic,14909,1723,587,docile,poor,average,helped by the other side,minor vassal
+247,feudal,warmonger,shamanic,58656,3757,125,agitators,destitute,weak,heroic leader,insignificant
+248,republic,businessperson,demonic,47753,885,610,lazy,rich,average,mercenary traditions,insignificant
+249,tribal,warmonger,shamanic,46997,235,80,agrarian,destitute,average,malefic forces,insignificant
+250,feudal,diplomatic,shamanic,39720,8471,312,agitators,average,average,access to precious metals,regional power
+251,nomadic,shadow,pantheistic,41843,3597,456,industrious,average,weak,access to precious metals,center of learning
+252,republic,businessperson,shamanic,81570,7226,349,agitators,average,strong,heroic leader,center of learning
+253,republic,diplomatic,pagan,64961,9238,189,docile,poor,weak,helped by the other side,minor vassal
+254,tribal,diplomatic,pagan,54802,9717,887,lazy,flourishing,strong,heroic leader,assimilated
+255,nomadic,diplomatic,pagan,89227,3248,173,docile,destitute,average,hidden relics,empire
+256,feudal,shadow,dualistic,75437,4143,290,agrarian,flourishing,strong,hidden relics,regional power
+257,republic,warmonger,pagan,96838,2333,548,agrarian,rich,weak,powerful horses,empire
+258,nomadic,warmonger,pantheistic,13423,261,206,agitators,flourishing,average,powerful horses,insignificant
+259,feudal,religious,demonic,89119,636,110,lazy,destitute,average,access to precious metals,empire
+260,republic,religious,dualistic,65295,3763,649,agitators,destitute,average,powerful horses,empire
+261,republic,shadow,pagan,7251,9948,931,docile,average,strong,malefic forces,empire
+262,republic,businessperson,dualistic,77001,4143,684,industrious,average,weak,malefic forces,regional power
+263,nomadic,businessperson,demonic,3749,8500,779,agrarian,average,average,mercenary traditions,empire
+264,tribal,religious,pantheistic,75117,2075,472,docile,rich,strong,hidden relics,ruins
+265,feudal,shadow,demonic,327,7445,529,docile,average,average,malefic forces,ruins
+266,nomadic,shadow,dualistic,6282,8237,725,urban,poor,average,access to precious metals,center of learning
+267,republic,religious,demonic,32665,6252,580,industrious,average,average,helped by the other side,minor vassal
+268,feudal,diplomatic,shamanic,52101,2583,980,docile,poor,weak,malefic forces,regional power
+269,tribal,religious,shamanic,76073,5244,363,urban,poor,weak,malefic forces,insignificant
+270,republic,businessperson,dualistic,57438,7173,947,docile,average,strong,powerful horses,empire
+271,feudal,warmonger,shamanic,73135,4001,478,industrious,flourishing,average,helped by the other side,empire
+272,nomadic,religious,pantheistic,46930,6509,186,docile,poor,average,access to precious metals,minor vassal
+273,nomadic,warmonger,demonic,6053,7365,567,industrious,poor,average,heroic leader,assimilated
+274,tribal,businessperson,shamanic,8922,6895,821,docile,rich,strong,mercenary traditions,insignificant
+275,feudal,diplomatic,pagan,6302,8097,815,agrarian,flourishing,strong,powerful horses,center of learning
+276,feudal,warmonger,demonic,30569,4358,753,agitators,average,weak,hidden relics,regional power
+277,feudal,religious,demonic,87506,2830,920,lazy,flourishing,average,access to precious metals,empire
+278,nomadic,religious,demonic,11193,4493,69,agitators,destitute,strong,access to precious metals,empire
+279,tribal,shadow,demonic,23171,1129,192,urban,destitute,weak,heroic leader,ruins
+280,tribal,diplomatic,pantheistic,24018,3401,837,industrious,poor,average,helped by the other side,regional power
+281,nomadic,businessperson,demonic,15074,7238,475,industrious,poor,weak,access to precious metals,assimilated
+282,republic,religious,dualistic,15050,2387,933,industrious,poor,strong,mercenary traditions,regional power
+283,nomadic,warmonger,shamanic,3737,5182,226,agrarian,destitute,weak,hidden relics,empire
+284,nomadic,religious,pagan,58915,8741,55,agrarian,destitute,weak,mercenary traditions,minor vassal
+285,republic,diplomatic,demonic,51594,1041,293,agrarian,flourishing,average,malefic forces,minor vassal
+286,feudal,shadow,demonic,14317,6292,989,industrious,destitute,average,helped by the other side,regional power
+287,feudal,diplomatic,pagan,8655,4440,643,docile,flourishing,average,powerful horses,center of learning
+288,feudal,businessperson,demonic,68129,7424,134,agitators,rich,average,malefic forces,ruins
+289,republic,religious,dualistic,90380,7994,929,agrarian,flourishing,weak,helped by the other side,ruins
+290,republic,shadow,shamanic,17248,3864,629,industrious,rich,weak,malefic forces,assimilated
+291,feudal,diplomatic,shamanic,40628,4672,290,lazy,destitute,strong,helped by the other side,ruins
+292,republic,warmonger,demonic,20072,826,12,docile,flourishing,strong,heroic leader,assimilated
+293,nomadic,religious,pantheistic,62149,9167,815,lazy,flourishing,weak,access to precious metals,assimilated
+294,feudal,businessperson,pantheistic,59009,843,900,urban,average,strong,malefic forces,insignificant
+295,feudal,businessperson,demonic,15447,7133,137,lazy,rich,weak,powerful horses,insignificant
+296,republic,businessperson,shamanic,62997,3610,163,agitators,rich,strong,access to precious metals,empire
+297,feudal,religious,pagan,89450,4472,825,docile,flourishing,strong,hidden relics,regional power
+298,feudal,shadow,pantheistic,99731,3880,663,docile,rich,average,hidden relics,assimilated
+299,nomadic,warmonger,shamanic,56510,2701,482,industrious,rich,strong,malefic forces,center of learning
+300,tribal,shadow,demonic,16971,9289,16,industrious,destitute,average,powerful horses,minor vassal
+301,tribal,religious,demonic,20439,6818,952,industrious,flourishing,average,access to precious metals,assimilated
+302,tribal,religious,pagan,44615,5074,317,urban,rich,average,malefic forces,ruins
+303,nomadic,warmonger,shamanic,25329,3725,109,urban,average,strong,access to precious metals,regional power
+304,nomadic,diplomatic,demonic,95479,1099,814,urban,poor,weak,powerful horses,center of learning
+305,republic,shadow,pantheistic,22016,418,601,urban,average,strong,powerful horses,empire
+306,republic,shadow,pagan,36035,7844,968,urban,flourishing,strong,helped by the other side,center of learning
+307,tribal,diplomatic,demonic,1637,4996,963,agitators,poor,average,heroic leader,regional power
+308,nomadic,warmonger,demonic,17865,174,783,agrarian,rich,weak,heroic leader,assimilated
+309,tribal,diplomatic,demonic,8861,7582,212,industrious,flourishing,average,heroic leader,regional power
+310,feudal,diplomatic,pagan,35301,689,625,agrarian,rich,weak,mercenary traditions,insignificant
+311,tribal,businessperson,demonic,68405,6033,911,industrious,destitute,average,access to precious metals,empire
+312,tribal,diplomatic,dualistic,7893,7536,355,agitators,poor,strong,powerful horses,empire
+313,republic,religious,shamanic,32758,8071,914,lazy,flourishing,average,heroic leader,empire
+314,nomadic,warmonger,pantheistic,52930,2938,298,agrarian,average,weak,helped by the other side,minor vassal
+315,tribal,diplomatic,pagan,42827,5776,233,industrious,poor,strong,malefic forces,regional power
+316,tribal,religious,demonic,67870,8538,573,urban,flourishing,average,heroic leader,assimilated
+317,feudal,businessperson,dualistic,83484,1551,549,agitators,average,weak,access to precious metals,empire
+318,nomadic,religious,pagan,13091,2045,32,urban,flourishing,weak,access to precious metals,center of learning
+319,nomadic,warmonger,shamanic,74438,3893,456,docile,rich,weak,access to precious metals,assimilated
+320,nomadic,religious,dualistic,90500,2553,166,docile,poor,average,hidden relics,assimilated
+321,republic,religious,pagan,62517,5459,814,urban,flourishing,strong,malefic forces,assimilated
+322,nomadic,businessperson,demonic,94455,1693,693,agrarian,flourishing,average,mercenary traditions,minor vassal
+323,tribal,diplomatic,demonic,39038,6899,716,lazy,destitute,average,powerful horses,assimilated
+324,nomadic,businessperson,dualistic,65540,4457,185,agrarian,poor,weak,powerful horses,insignificant
+325,tribal,diplomatic,pantheistic,95349,3059,48,urban,average,strong,malefic forces,insignificant
+326,nomadic,businessperson,pantheistic,47317,8211,899,urban,poor,strong,mercenary traditions,empire
+327,nomadic,diplomatic,dualistic,51327,652,890,urban,destitute,weak,hidden relics,center of learning
+328,republic,diplomatic,pantheistic,25168,5538,686,agrarian,flourishing,average,access to precious metals,insignificant
+329,republic,diplomatic,pagan,82686,7439,709,industrious,rich,weak,malefic forces,empire
+330,tribal,diplomatic,pagan,77778,1314,898,agitators,flourishing,weak,helped by the other side,assimilated
+331,nomadic,diplomatic,demonic,80989,8370,719,agrarian,flourishing,average,powerful horses,ruins
+332,feudal,warmonger,demonic,8822,1211,635,lazy,flourishing,weak,helped by the other side,regional power
+333,nomadic,diplomatic,dualistic,54744,9806,75,industrious,rich,average,access to precious metals,ruins
+334,nomadic,diplomatic,dualistic,49206,7504,83,lazy,average,strong,hidden relics,empire
+335,nomadic,religious,demonic,61479,6437,894,agitators,rich,strong,mercenary traditions,empire
+336,feudal,shadow,pagan,17665,9017,506,agrarian,destitute,average,mercenary traditions,regional power
+337,tribal,diplomatic,pantheistic,49265,6911,836,urban,rich,average,helped by the other side,insignificant
+338,nomadic,shadow,shamanic,97311,8612,841,urban,poor,average,helped by the other side,insignificant
+339,republic,religious,dualistic,86253,5059,149,urban,average,strong,malefic forces,ruins
+340,tribal,businessperson,shamanic,44366,6106,902,docile,destitute,average,hidden relics,ruins
+341,feudal,businessperson,pantheistic,24020,6736,772,urban,destitute,strong,malefic forces,ruins
+342,republic,businessperson,demonic,58423,3149,287,agrarian,average,weak,mercenary traditions,regional power
+343,nomadic,warmonger,dualistic,28547,3051,877,docile,average,weak,helped by the other side,center of learning
+344,feudal,diplomatic,pagan,82069,2781,772,industrious,poor,average,powerful horses,ruins
+345,tribal,businessperson,demonic,30145,109,598,docile,destitute,strong,heroic leader,regional power
+346,nomadic,warmonger,shamanic,36660,5697,255,lazy,average,weak,hidden relics,assimilated
+347,nomadic,businessperson,dualistic,77698,4974,766,industrious,poor,weak,mercenary traditions,ruins
+348,tribal,warmonger,pantheistic,14203,1167,405,urban,average,average,helped by the other side,insignificant
+349,nomadic,warmonger,shamanic,95120,5151,477,urban,destitute,weak,hidden relics,insignificant
+350,tribal,diplomatic,dualistic,32810,9406,152,lazy,flourishing,strong,heroic leader,insignificant
+351,feudal,diplomatic,shamanic,22683,5543,803,lazy,poor,strong,hidden relics,regional power
+352,feudal,businessperson,shamanic,16951,2212,914,agitators,poor,average,powerful horses,insignificant
+353,nomadic,warmonger,demonic,56261,314,975,urban,destitute,average,mercenary traditions,ruins
+354,feudal,shadow,pantheistic,68501,9614,224,industrious,flourishing,average,helped by the other side,regional power
+355,feudal,religious,dualistic,29275,4340,478,lazy,poor,weak,malefic forces,center of learning
+356,feudal,businessperson,pagan,99636,173,940,docile,poor,average,hidden relics,regional power
+357,tribal,businessperson,dualistic,40197,2788,277,agitators,rich,average,helped by the other side,insignificant
+358,feudal,businessperson,demonic,62279,6250,843,docile,flourishing,weak,heroic leader,insignificant
+359,feudal,religious,demonic,6636,1244,820,urban,poor,strong,hidden relics,insignificant
+360,tribal,shadow,dualistic,70184,3452,488,industrious,flourishing,strong,access to precious metals,assimilated
+361,feudal,diplomatic,pantheistic,2757,4837,102,agitators,rich,average,mercenary traditions,assimilated
+362,republic,diplomatic,dualistic,34844,7197,376,docile,rich,strong,powerful horses,minor vassal
+363,tribal,religious,demonic,49781,9900,921,agitators,rich,strong,helped by the other side,assimilated
+364,feudal,diplomatic,pagan,54785,1090,596,industrious,destitute,weak,access to precious metals,minor vassal
+365,feudal,businessperson,pantheistic,42878,3079,877,docile,destitute,average,mercenary traditions,assimilated
+366,tribal,warmonger,shamanic,69469,8502,436,agitators,poor,weak,helped by the other side,center of learning
+367,republic,warmonger,demonic,85863,5678,370,urban,poor,weak,malefic forces,regional power
+368,republic,shadow,shamanic,58121,9499,360,agrarian,average,average,helped by the other side,empire
+369,nomadic,shadow,pantheistic,12981,5308,659,lazy,average,weak,helped by the other side,minor vassal
+370,republic,diplomatic,demonic,48960,3442,680,docile,rich,weak,malefic forces,empire
+371,tribal,shadow,pagan,75121,1257,432,industrious,average,strong,helped by the other side,assimilated
+372,tribal,religious,pagan,59978,2229,472,docile,flourishing,weak,hidden relics,assimilated
+373,nomadic,religious,demonic,540,3219,875,docile,average,average,malefic forces,empire
+374,tribal,diplomatic,pagan,33281,2532,938,lazy,rich,average,malefic forces,insignificant
+375,tribal,businessperson,dualistic,61561,4793,532,docile,poor,weak,powerful horses,minor vassal
+376,tribal,diplomatic,demonic,77177,5505,66,industrious,destitute,weak,hidden relics,insignificant
+377,republic,diplomatic,pagan,21504,1359,765,docile,flourishing,average,access to precious metals,insignificant
+378,feudal,diplomatic,pantheistic,57731,2255,911,agitators,rich,weak,heroic leader,minor vassal
+379,tribal,diplomatic,shamanic,12058,9842,393,industrious,destitute,average,heroic leader,regional power
+380,nomadic,warmonger,demonic,15074,9054,232,agitators,average,average,mercenary traditions,minor vassal
+381,nomadic,shadow,demonic,76163,5456,467,industrious,poor,average,malefic forces,regional power
+382,republic,diplomatic,pagan,26305,1393,524,industrious,flourishing,average,powerful horses,regional power
+383,tribal,warmonger,demonic,19925,5091,96,agrarian,destitute,weak,heroic leader,minor vassal
+384,nomadic,religious,pagan,50218,7901,833,industrious,flourishing,average,powerful horses,assimilated
+385,feudal,religious,demonic,23756,7823,376,agrarian,flourishing,strong,powerful horses,insignificant
+386,republic,warmonger,pagan,68593,7127,902,docile,rich,average,access to precious metals,ruins
+387,nomadic,shadow,pantheistic,10276,1323,67,industrious,destitute,average,helped by the other side,assimilated
+388,nomadic,warmonger,dualistic,55594,3098,467,docile,average,strong,malefic forces,ruins
+389,republic,diplomatic,shamanic,54410,408,935,urban,average,strong,access to precious metals,empire
+390,republic,warmonger,pagan,59307,9136,50,agitators,average,strong,helped by the other side,regional power
+391,nomadic,warmonger,pagan,58111,3175,113,agitators,flourishing,strong,heroic leader,insignificant
+392,republic,shadow,pantheistic,53619,9546,874,urban,rich,strong,mercenary traditions,assimilated
+393,feudal,diplomatic,pantheistic,57168,3480,179,agrarian,destitute,average,powerful horses,regional power
+394,tribal,businessperson,pantheistic,42387,6666,739,agrarian,destitute,weak,powerful horses,empire
+395,tribal,shadow,dualistic,82555,2381,311,agrarian,rich,strong,helped by the other side,insignificant
+396,republic,businessperson,demonic,94634,5670,488,urban,poor,average,malefic forces,center of learning
+397,republic,businessperson,dualistic,87031,5750,102,lazy,destitute,weak,hidden relics,center of learning
+398,feudal,businessperson,demonic,55411,2760,886,agrarian,average,weak,helped by the other side,center of learning
+399,nomadic,businessperson,demonic,46753,4152,309,lazy,average,weak,malefic forces,ruins
+400,nomadic,warmonger,pantheistic,90553,2861,875,industrious,destitute,weak,mercenary traditions,ruins
+401,feudal,warmonger,pantheistic,70081,6393,67,docile,rich,average,mercenary traditions,assimilated
+402,nomadic,warmonger,shamanic,62095,2927,221,agrarian,flourishing,average,helped by the other side,center of learning
+403,republic,religious,pantheistic,82638,283,297,agitators,rich,weak,helped by the other side,regional power
+404,feudal,religious,pantheistic,92576,4748,213,industrious,poor,strong,heroic leader,assimilated
+405,tribal,warmonger,dualistic,72403,8592,83,docile,average,average,helped by the other side,regional power
+406,feudal,religious,pagan,65555,9310,345,agitators,flourishing,strong,helped by the other side,ruins
+407,nomadic,shadow,dualistic,80069,7250,101,agitators,average,weak,helped by the other side,center of learning
+408,republic,warmonger,dualistic,45092,7276,455,lazy,destitute,weak,malefic forces,empire
+409,republic,warmonger,demonic,27644,6857,199,lazy,average,strong,malefic forces,minor vassal
+410,republic,shadow,shamanic,64052,2151,904,industrious,flourishing,strong,helped by the other side,empire
+411,republic,diplomatic,shamanic,62398,6611,808,docile,destitute,average,access to precious metals,insignificant
+412,nomadic,diplomatic,pagan,88047,3663,682,agrarian,flourishing,strong,helped by the other side,assimilated
+413,nomadic,religious,demonic,30138,2525,486,urban,destitute,strong,mercenary traditions,ruins
+414,feudal,businessperson,dualistic,45039,7878,85,docile,destitute,average,helped by the other side,assimilated
+415,tribal,religious,shamanic,58571,2017,100,urban,poor,average,hidden relics,minor vassal
+416,republic,businessperson,pagan,75226,2228,127,docile,poor,strong,powerful horses,insignificant
+417,republic,shadow,pantheistic,5863,5060,235,agitators,flourishing,average,helped by the other side,empire
+418,tribal,businessperson,demonic,51288,1740,430,industrious,rich,weak,hidden relics,center of learning
+419,feudal,religious,pantheistic,62765,5063,524,industrious,destitute,strong,malefic forces,regional power
+420,republic,religious,dualistic,55089,7142,399,urban,flourishing,average,malefic forces,center of learning
+421,nomadic,businessperson,shamanic,70118,6130,620,agrarian,poor,weak,hidden relics,minor vassal
+422,nomadic,warmonger,pantheistic,83617,1540,443,docile,flourishing,weak,hidden relics,regional power
+423,nomadic,diplomatic,demonic,79868,9993,466,docile,poor,weak,mercenary traditions,insignificant
+424,feudal,diplomatic,dualistic,25188,9386,70,lazy,flourishing,strong,malefic forces,empire
+425,republic,shadow,shamanic,28585,3555,379,industrious,rich,weak,malefic forces,empire
+426,tribal,warmonger,pantheistic,71892,7910,243,industrious,flourishing,weak,malefic forces,assimilated
+427,tribal,religious,dualistic,91662,3882,498,urban,flourishing,strong,helped by the other side,ruins
+428,republic,shadow,pagan,24210,8351,165,industrious,poor,average,hidden relics,ruins
+429,feudal,businessperson,demonic,34912,993,251,urban,destitute,weak,helped by the other side,regional power
+430,nomadic,diplomatic,shamanic,51473,3906,500,industrious,poor,strong,heroic leader,regional power
+431,feudal,religious,dualistic,25733,9072,791,lazy,average,average,mercenary traditions,ruins
+432,tribal,diplomatic,pantheistic,82059,1347,28,lazy,average,strong,access to precious metals,empire
+433,feudal,religious,pagan,82964,2594,308,industrious,destitute,strong,access to precious metals,assimilated
+434,republic,shadow,pantheistic,99298,7585,499,urban,destitute,average,powerful horses,center of learning
+435,nomadic,businessperson,shamanic,85229,8918,789,industrious,destitute,weak,helped by the other side,center of learning
+436,nomadic,warmonger,shamanic,65931,9326,554,agitators,average,strong,heroic leader,regional power
+437,tribal,warmonger,dualistic,8445,965,270,docile,rich,strong,powerful horses,insignificant
+438,republic,diplomatic,pantheistic,21193,8644,981,docile,poor,average,access to precious metals,insignificant
+439,republic,diplomatic,pantheistic,8475,6496,300,industrious,destitute,weak,mercenary traditions,center of learning
+440,republic,diplomatic,shamanic,91724,7922,301,industrious,rich,average,powerful horses,regional power
+441,republic,religious,demonic,725,9921,368,urban,destitute,weak,malefic forces,regional power
+442,republic,businessperson,shamanic,40273,9475,89,agitators,poor,weak,malefic forces,ruins
+443,nomadic,shadow,shamanic,96308,5480,538,agrarian,average,strong,helped by the other side,ruins
+444,republic,shadow,demonic,11202,821,718,industrious,poor,strong,malefic forces,ruins
+445,nomadic,shadow,dualistic,46574,1459,988,urban,rich,strong,access to precious metals,insignificant
+446,nomadic,warmonger,demonic,45746,6231,912,urban,average,average,hidden relics,insignificant
+447,nomadic,religious,pantheistic,23000,7096,395,docile,average,strong,mercenary traditions,center of learning
+448,republic,diplomatic,pantheistic,88662,2911,256,agitators,rich,average,helped by the other side,center of learning
+449,feudal,warmonger,shamanic,5675,9044,80,industrious,destitute,weak,helped by the other side,assimilated
+450,tribal,shadow,pagan,58437,4183,878,urban,flourishing,average,access to precious metals,center of learning
+451,nomadic,religious,shamanic,78769,373,69,lazy,destitute,average,powerful horses,center of learning
+452,tribal,diplomatic,pantheistic,92184,8818,629,industrious,flourishing,weak,malefic forces,minor vassal
+453,republic,diplomatic,demonic,38420,7750,514,lazy,destitute,weak,powerful horses,insignificant
+454,feudal,warmonger,demonic,20291,215,48,lazy,destitute,strong,malefic forces,regional power
+455,republic,businessperson,pagan,86674,4906,321,docile,average,weak,powerful horses,empire
+456,feudal,religious,shamanic,54698,4435,682,lazy,flourishing,weak,hidden relics,assimilated
+457,tribal,diplomatic,pagan,77821,4494,436,agitators,poor,average,malefic forces,ruins
+458,tribal,warmonger,dualistic,40138,5320,193,agitators,rich,strong,heroic leader,empire
+459,nomadic,businessperson,pantheistic,736,5870,446,industrious,rich,weak,heroic leader,minor vassal
+460,republic,diplomatic,shamanic,4032,7329,973,industrious,average,average,malefic forces,assimilated
+461,republic,businessperson,demonic,97296,1023,678,agitators,average,average,powerful horses,ruins
+462,republic,religious,demonic,12282,6972,687,docile,average,average,mercenary traditions,empire
+463,nomadic,diplomatic,pantheistic,68864,6092,943,lazy,destitute,average,helped by the other side,regional power
+464,feudal,shadow,dualistic,33978,5607,991,industrious,flourishing,weak,access to precious metals,minor vassal
+465,feudal,shadow,shamanic,64023,5875,761,industrious,rich,average,access to precious metals,regional power
+466,nomadic,businessperson,dualistic,586,5888,307,agitators,poor,average,powerful horses,center of learning
+467,feudal,businessperson,pagan,67728,3357,876,industrious,destitute,weak,helped by the other side,ruins
+468,nomadic,diplomatic,pagan,72727,2538,377,agitators,destitute,strong,malefic forces,center of learning
+469,nomadic,religious,demonic,24632,9664,188,industrious,average,average,mercenary traditions,minor vassal
+470,nomadic,shadow,shamanic,57803,1542,14,agitators,poor,strong,powerful horses,ruins
+471,republic,businessperson,demonic,76972,1175,202,industrious,average,average,malefic forces,assimilated
+472,nomadic,businessperson,dualistic,98308,2881,824,industrious,rich,strong,hidden relics,center of learning
+473,nomadic,businessperson,shamanic,8898,9542,734,urban,rich,strong,access to precious metals,center of learning
+474,feudal,religious,pantheistic,35812,8213,49,lazy,average,average,access to precious metals,assimilated
+475,feudal,diplomatic,demonic,98497,1764,334,agrarian,average,average,hidden relics,regional power
+476,nomadic,warmonger,pagan,99889,3716,670,urban,rich,weak,malefic forces,insignificant
+477,tribal,businessperson,demonic,52200,5200,244,docile,poor,average,hidden relics,regional power
+478,feudal,businessperson,pantheistic,62020,8347,298,industrious,average,strong,hidden relics,center of learning
+479,republic,businessperson,demonic,61233,6222,623,urban,rich,average,hidden relics,minor vassal
+480,republic,diplomatic,shamanic,13628,1995,821,agrarian,rich,strong,helped by the other side,ruins
+481,tribal,businessperson,pantheistic,38523,4311,572,lazy,rich,average,mercenary traditions,assimilated
+482,feudal,warmonger,shamanic,77890,1125,95,agitators,flourishing,average,helped by the other side,minor vassal
+483,feudal,warmonger,demonic,92479,3520,256,agrarian,poor,strong,heroic leader,assimilated
+484,tribal,religious,shamanic,97821,46,186,industrious,rich,strong,hidden relics,empire
+485,nomadic,warmonger,pantheistic,24449,1860,741,industrious,average,strong,helped by the other side,center of learning
+486,tribal,religious,pagan,53713,7674,796,industrious,destitute,weak,helped by the other side,insignificant
+487,tribal,warmonger,pantheistic,37005,9936,877,lazy,flourishing,average,malefic forces,minor vassal
+488,republic,shadow,demonic,2920,9370,5,agitators,destitute,weak,mercenary traditions,assimilated
+489,nomadic,shadow,demonic,28652,4828,174,urban,rich,weak,powerful horses,center of learning
+490,feudal,shadow,pagan,97862,9354,110,agrarian,destitute,weak,heroic leader,regional power
+491,feudal,businessperson,demonic,99708,279,655,urban,average,average,access to precious metals,insignificant
+492,republic,diplomatic,demonic,83075,4447,795,docile,average,strong,access to precious metals,insignificant
+493,tribal,businessperson,demonic,28382,4901,397,industrious,flourishing,strong,heroic leader,empire
+494,republic,religious,pagan,59800,5032,427,industrious,flourishing,weak,heroic leader,center of learning
+495,tribal,warmonger,demonic,83784,4855,619,agrarian,destitute,average,mercenary traditions,insignificant
+496,republic,shadow,dualistic,38774,4876,460,docile,poor,weak,helped by the other side,assimilated
+497,republic,warmonger,demonic,8413,5791,110,agitators,destitute,strong,heroic leader,regional power
+498,tribal,religious,shamanic,98117,2221,419,lazy,average,strong,powerful horses,assimilated
+499,nomadic,businessperson,demonic,8230,5271,222,lazy,destitute,weak,malefic forces,insignificant
+500,republic,warmonger,shamanic,97936,5711,694,agitators,average,weak,helped by the other side,center of learning
+501,republic,businessperson,dualistic,80554,9332,694,agrarian,destitute,average,helped by the other side,minor vassal
+502,feudal,religious,pagan,75796,231,949,industrious,flourishing,average,heroic leader,minor vassal
+503,republic,businessperson,pantheistic,42247,6174,279,lazy,flourishing,average,hidden relics,ruins
+504,tribal,religious,demonic,16212,471,315,lazy,destitute,weak,access to precious metals,minor vassal
+505,nomadic,warmonger,shamanic,21176,8666,54,urban,rich,average,hidden relics,assimilated
+506,tribal,diplomatic,pantheistic,52408,3592,256,lazy,flourishing,average,malefic forces,assimilated
+507,nomadic,religious,demonic,52507,9783,291,agrarian,destitute,strong,access to precious metals,ruins
+508,nomadic,shadow,dualistic,78706,7653,594,docile,flourishing,strong,malefic forces,empire
+509,nomadic,shadow,dualistic,15144,9433,508,agrarian,destitute,average,powerful horses,ruins
+510,feudal,businessperson,demonic,79411,8909,97,agitators,destitute,average,helped by the other side,regional power
+511,feudal,shadow,pagan,14065,1938,840,agrarian,average,strong,hidden relics,empire
+512,tribal,religious,pantheistic,37477,2985,330,docile,destitute,average,mercenary traditions,assimilated
+513,feudal,diplomatic,pantheistic,43746,7955,341,docile,rich,average,heroic leader,assimilated
+514,nomadic,warmonger,shamanic,3533,8053,417,industrious,flourishing,weak,heroic leader,ruins
+515,feudal,shadow,demonic,75054,7656,536,industrious,rich,strong,powerful horses,center of learning
+516,nomadic,religious,demonic,29940,993,319,industrious,destitute,weak,helped by the other side,regional power
+517,tribal,diplomatic,pagan,16899,2939,261,agitators,rich,weak,helped by the other side,assimilated
+518,republic,religious,dualistic,80671,2477,541,agitators,flourishing,weak,powerful horses,center of learning
+519,tribal,religious,dualistic,46233,3929,752,docile,flourishing,strong,mercenary traditions,regional power
+520,tribal,diplomatic,dualistic,18172,6914,328,urban,average,average,mercenary traditions,empire
+521,feudal,religious,pagan,33591,6911,711,agitators,flourishing,strong,access to precious metals,assimilated
+522,feudal,warmonger,shamanic,46846,6958,195,agrarian,rich,weak,helped by the other side,ruins
+523,feudal,shadow,dualistic,39961,72,784,docile,average,strong,helped by the other side,empire
+524,feudal,shadow,demonic,36870,3971,862,industrious,destitute,strong,heroic leader,empire
+525,tribal,religious,pagan,17958,9331,742,agrarian,rich,strong,powerful horses,ruins
+526,republic,warmonger,dualistic,91240,4149,144,lazy,poor,weak,heroic leader,regional power
+527,tribal,businessperson,dualistic,25426,2425,498,industrious,destitute,weak,helped by the other side,empire
+528,feudal,diplomatic,dualistic,25531,2395,568,lazy,poor,weak,mercenary traditions,ruins
+529,tribal,religious,pantheistic,25072,9830,738,docile,average,average,access to precious metals,minor vassal
+530,feudal,businessperson,dualistic,69788,570,573,industrious,rich,weak,helped by the other side,minor vassal
+531,tribal,diplomatic,pagan,17408,6959,616,industrious,poor,weak,heroic leader,ruins
+532,feudal,shadow,demonic,47798,7286,695,agitators,flourishing,average,heroic leader,regional power
+533,nomadic,diplomatic,dualistic,79532,7534,325,lazy,poor,strong,malefic forces,center of learning
+534,feudal,shadow,demonic,91814,6246,923,industrious,destitute,weak,access to precious metals,regional power
+535,republic,religious,demonic,12555,2116,761,agitators,average,average,helped by the other side,assimilated
+536,republic,businessperson,demonic,86678,2969,660,agrarian,poor,weak,hidden relics,empire
+537,republic,religious,demonic,42919,3037,461,industrious,destitute,strong,hidden relics,assimilated
+538,tribal,religious,pagan,16153,9588,442,agitators,destitute,strong,helped by the other side,assimilated
+539,republic,diplomatic,dualistic,42052,6447,163,agrarian,average,average,powerful horses,insignificant
+540,republic,religious,pantheistic,21702,2369,849,agrarian,average,weak,heroic leader,minor vassal
+541,nomadic,businessperson,shamanic,95457,7457,300,agrarian,destitute,weak,heroic leader,insignificant
+542,republic,religious,dualistic,11154,757,209,industrious,poor,strong,mercenary traditions,empire
+543,nomadic,businessperson,demonic,78104,561,99,agrarian,average,weak,access to precious metals,regional power
+544,republic,religious,shamanic,76969,4925,937,agrarian,rich,strong,mercenary traditions,ruins
+545,feudal,shadow,dualistic,87249,8048,673,industrious,flourishing,average,heroic leader,regional power
+546,republic,diplomatic,shamanic,42083,6612,528,urban,destitute,strong,powerful horses,minor vassal
+547,republic,businessperson,dualistic,17459,3486,956,agrarian,average,strong,powerful horses,ruins
+548,feudal,religious,pagan,55759,7841,158,docile,flourishing,average,access to precious metals,center of learning
+549,republic,religious,shamanic,32969,3972,701,urban,poor,average,mercenary traditions,insignificant
+550,republic,diplomatic,pantheistic,95990,2704,166,industrious,average,strong,heroic leader,regional power
+551,tribal,diplomatic,demonic,76547,3517,138,agrarian,poor,average,powerful horses,minor vassal
+552,feudal,diplomatic,pantheistic,32189,3469,685,agitators,destitute,weak,powerful horses,insignificant
+553,republic,warmonger,pagan,62958,9504,314,docile,destitute,strong,powerful horses,assimilated
+554,republic,warmonger,pantheistic,40093,4637,228,agrarian,flourishing,weak,mercenary traditions,assimilated
+555,feudal,religious,pagan,38902,7850,95,agrarian,destitute,weak,access to precious metals,minor vassal
+556,republic,shadow,pantheistic,27860,9100,536,docile,poor,strong,access to precious metals,minor vassal
+557,tribal,businessperson,shamanic,24144,848,760,industrious,rich,average,access to precious metals,center of learning
+558,tribal,diplomatic,pantheistic,87934,9668,936,urban,rich,average,helped by the other side,regional power
+559,feudal,diplomatic,dualistic,95411,417,53,industrious,rich,weak,hidden relics,regional power
+560,feudal,religious,dualistic,46422,9273,529,docile,poor,average,hidden relics,empire
+561,republic,diplomatic,demonic,62533,3318,758,agitators,rich,weak,heroic leader,minor vassal
+562,republic,warmonger,pantheistic,50138,2497,417,agitators,average,weak,heroic leader,minor vassal
+563,republic,shadow,pagan,66156,7715,678,industrious,poor,strong,mercenary traditions,regional power
+564,nomadic,businessperson,pantheistic,95923,5487,962,agitators,poor,strong,mercenary traditions,regional power
+565,tribal,warmonger,dualistic,76496,481,542,industrious,destitute,strong,mercenary traditions,regional power
+566,tribal,diplomatic,pantheistic,43152,229,593,docile,rich,average,access to precious metals,insignificant
+567,nomadic,shadow,shamanic,68399,5346,45,industrious,average,weak,hidden relics,center of learning
+568,republic,warmonger,shamanic,27682,3479,174,agitators,destitute,strong,heroic leader,ruins
+569,tribal,diplomatic,dualistic,26565,5524,252,industrious,rich,average,heroic leader,center of learning
+570,tribal,religious,pagan,58049,6329,982,industrious,destitute,strong,heroic leader,center of learning
+571,tribal,businessperson,pagan,4421,4604,770,agitators,flourishing,weak,hidden relics,ruins
+572,nomadic,diplomatic,pantheistic,87434,1669,591,agitators,poor,strong,mercenary traditions,insignificant
+573,nomadic,businessperson,dualistic,80477,50,330,docile,destitute,strong,powerful horses,insignificant
+574,republic,religious,demonic,57042,606,525,lazy,rich,average,mercenary traditions,minor vassal
+575,tribal,warmonger,pagan,8961,204,806,urban,destitute,weak,hidden relics,assimilated
+576,republic,businessperson,shamanic,55758,4527,123,lazy,average,weak,heroic leader,insignificant
+577,republic,shadow,shamanic,34784,8794,539,lazy,destitute,average,access to precious metals,insignificant
+578,nomadic,diplomatic,dualistic,63544,4910,955,lazy,rich,strong,helped by the other side,insignificant
+579,nomadic,religious,pagan,57386,5016,707,docile,flourishing,weak,malefic forces,center of learning
+580,nomadic,religious,pantheistic,95767,3252,456,agrarian,poor,weak,hidden relics,minor vassal
+581,republic,diplomatic,pantheistic,87282,505,91,agitators,average,weak,mercenary traditions,regional power
+582,republic,religious,demonic,89131,3161,421,industrious,destitute,weak,access to precious metals,ruins
+583,feudal,shadow,pagan,84595,1651,191,lazy,destitute,strong,heroic leader,assimilated
+584,nomadic,shadow,shamanic,28952,1141,246,agrarian,average,weak,malefic forces,assimilated
+585,republic,businessperson,dualistic,75859,8976,818,lazy,destitute,weak,mercenary traditions,insignificant
+586,republic,diplomatic,demonic,5920,2830,109,urban,flourishing,weak,powerful horses,ruins
+587,tribal,religious,dualistic,16771,3106,954,urban,average,strong,helped by the other side,center of learning
+588,republic,businessperson,pantheistic,89913,3173,475,lazy,destitute,average,powerful horses,minor vassal
+589,feudal,religious,demonic,26090,161,128,industrious,poor,weak,hidden relics,ruins
+590,feudal,warmonger,shamanic,59563,933,716,agrarian,rich,weak,powerful horses,empire
+591,republic,religious,shamanic,37694,4832,988,agrarian,flourishing,average,malefic forces,empire
+592,nomadic,diplomatic,pantheistic,6392,8213,808,lazy,destitute,average,helped by the other side,empire
+593,feudal,businessperson,demonic,15446,3032,388,agrarian,average,weak,powerful horses,insignificant
+594,feudal,shadow,demonic,85803,2434,49,industrious,poor,weak,malefic forces,minor vassal
+595,nomadic,warmonger,shamanic,79324,6069,442,agrarian,poor,weak,access to precious metals,ruins
+596,republic,religious,shamanic,39791,6153,236,urban,average,average,mercenary traditions,minor vassal
+597,tribal,shadow,dualistic,93949,7494,612,lazy,rich,average,powerful horses,minor vassal
+598,nomadic,shadow,demonic,17057,3376,304,lazy,destitute,strong,hidden relics,regional power
+599,nomadic,businessperson,pantheistic,49539,4884,845,docile,flourishing,strong,hidden relics,minor vassal
+600,nomadic,businessperson,demonic,84719,8582,501,docile,destitute,weak,helped by the other side,regional power
+601,feudal,warmonger,demonic,9358,9204,10,industrious,flourishing,strong,heroic leader,center of learning
+602,tribal,diplomatic,shamanic,98866,8003,801,agitators,rich,weak,helped by the other side,minor vassal
+603,republic,warmonger,demonic,65683,6172,106,docile,poor,average,helped by the other side,assimilated
+604,nomadic,businessperson,dualistic,80442,4166,706,industrious,rich,strong,heroic leader,center of learning
+605,republic,shadow,dualistic,64239,6051,703,agrarian,average,weak,powerful horses,minor vassal
+606,tribal,diplomatic,shamanic,34259,2260,804,industrious,rich,strong,powerful horses,ruins
+607,tribal,shadow,demonic,43733,4143,942,agrarian,destitute,average,heroic leader,regional power
+608,feudal,diplomatic,dualistic,39281,6106,768,agrarian,destitute,weak,malefic forces,ruins
+609,feudal,shadow,pagan,59283,8562,632,docile,average,strong,hidden relics,center of learning
+610,nomadic,warmonger,shamanic,41827,2913,125,agrarian,poor,weak,powerful horses,assimilated
+611,tribal,businessperson,pantheistic,31638,2579,201,industrious,poor,weak,powerful horses,insignificant
+612,feudal,warmonger,demonic,85003,7816,924,industrious,average,average,mercenary traditions,regional power
+613,tribal,businessperson,shamanic,86493,611,255,lazy,flourishing,weak,malefic forces,assimilated
+614,republic,warmonger,shamanic,54265,2950,535,urban,destitute,average,powerful horses,minor vassal
+615,feudal,shadow,pagan,99699,9122,599,urban,average,weak,hidden relics,assimilated
+616,republic,religious,demonic,7726,1173,59,docile,poor,strong,helped by the other side,assimilated
+617,nomadic,diplomatic,dualistic,63247,2342,650,urban,average,strong,hidden relics,regional power
+618,republic,diplomatic,demonic,52220,5672,827,agitators,poor,weak,malefic forces,assimilated
+619,tribal,diplomatic,dualistic,90950,9082,948,lazy,destitute,weak,helped by the other side,center of learning
+620,nomadic,warmonger,shamanic,99132,4607,119,agitators,rich,weak,access to precious metals,minor vassal
+621,republic,diplomatic,pantheistic,87562,3348,90,lazy,destitute,weak,powerful horses,insignificant
+622,nomadic,businessperson,pagan,45674,3387,327,urban,rich,weak,hidden relics,ruins
+623,feudal,shadow,demonic,74222,9140,14,agrarian,poor,strong,heroic leader,insignificant
+624,tribal,diplomatic,pantheistic,56515,8202,74,industrious,destitute,average,mercenary traditions,regional power
+625,tribal,businessperson,shamanic,75260,5940,79,industrious,flourishing,average,hidden relics,insignificant
+626,feudal,religious,dualistic,91832,2723,810,docile,destitute,weak,heroic leader,assimilated
+627,feudal,shadow,demonic,48644,987,287,agrarian,poor,strong,helped by the other side,insignificant
+628,nomadic,religious,pagan,29544,6175,908,agitators,rich,average,mercenary traditions,minor vassal
+629,nomadic,religious,shamanic,34942,4210,891,docile,flourishing,average,malefic forces,empire
+630,nomadic,warmonger,dualistic,20286,3838,43,urban,average,average,powerful horses,regional power
+631,nomadic,warmonger,dualistic,31954,8756,618,industrious,flourishing,strong,mercenary traditions,insignificant
+632,tribal,religious,dualistic,53073,1354,971,lazy,flourishing,weak,heroic leader,ruins
+633,tribal,diplomatic,pagan,87185,9263,747,urban,destitute,strong,powerful horses,ruins
+634,feudal,religious,demonic,45350,5420,681,agitators,poor,strong,heroic leader,assimilated
+635,nomadic,businessperson,dualistic,76504,9368,28,lazy,average,weak,hidden relics,regional power
+636,nomadic,businessperson,dualistic,35482,6934,466,urban,flourishing,weak,powerful horses,assimilated
+637,feudal,businessperson,pagan,6474,7372,769,agrarian,rich,strong,access to precious metals,insignificant
+638,tribal,diplomatic,dualistic,33045,5028,347,agrarian,poor,strong,access to precious metals,insignificant
+639,tribal,businessperson,dualistic,53257,6058,14,urban,poor,weak,heroic leader,insignificant
+640,feudal,diplomatic,pagan,95395,1101,893,lazy,rich,weak,powerful horses,assimilated
+641,feudal,diplomatic,pagan,91009,3772,109,urban,flourishing,weak,hidden relics,empire
+642,republic,shadow,dualistic,27780,9673,752,agrarian,destitute,strong,mercenary traditions,regional power
+643,tribal,diplomatic,pantheistic,30611,9391,298,agitators,destitute,average,heroic leader,assimilated
+644,republic,businessperson,pagan,41755,4304,61,docile,poor,average,heroic leader,ruins
+645,feudal,warmonger,pantheistic,73232,5466,389,agrarian,poor,weak,powerful horses,empire
+646,tribal,shadow,pagan,30463,2968,404,agrarian,poor,weak,mercenary traditions,assimilated
+647,feudal,warmonger,dualistic,94383,2487,467,urban,flourishing,strong,mercenary traditions,center of learning
+648,feudal,diplomatic,pantheistic,9229,8711,49,lazy,poor,weak,helped by the other side,minor vassal
+649,nomadic,diplomatic,demonic,6754,8720,528,docile,poor,weak,malefic forces,minor vassal
+650,nomadic,warmonger,dualistic,84118,3215,147,lazy,rich,average,malefic forces,center of learning
+651,tribal,businessperson,pantheistic,58014,850,521,lazy,rich,strong,malefic forces,insignificant
+652,tribal,shadow,dualistic,20959,8252,27,agrarian,flourishing,strong,heroic leader,ruins
+653,nomadic,diplomatic,demonic,43992,9582,459,docile,poor,average,heroic leader,empire
+654,feudal,diplomatic,demonic,85782,811,542,agitators,destitute,average,helped by the other side,center of learning
+655,republic,warmonger,dualistic,24195,9275,71,agrarian,average,weak,malefic forces,regional power
+656,feudal,religious,dualistic,72290,6575,744,lazy,poor,weak,helped by the other side,minor vassal
+657,republic,warmonger,demonic,18436,7409,197,urban,average,strong,powerful horses,insignificant
+658,republic,religious,pantheistic,55640,3860,528,agitators,rich,strong,access to precious metals,center of learning
+659,nomadic,diplomatic,shamanic,41649,8413,538,urban,destitute,strong,powerful horses,insignificant
+660,tribal,warmonger,shamanic,83056,2960,434,lazy,flourishing,weak,mercenary traditions,minor vassal
+661,nomadic,warmonger,demonic,26389,4062,809,agitators,flourishing,strong,access to precious metals,empire
+662,feudal,diplomatic,demonic,54670,1550,577,urban,destitute,weak,powerful horses,ruins
+663,feudal,warmonger,shamanic,33561,9388,801,industrious,rich,average,mercenary traditions,empire
+664,feudal,religious,pagan,35421,159,957,industrious,poor,weak,hidden relics,assimilated
+665,feudal,shadow,pagan,28607,5785,464,docile,average,strong,powerful horses,assimilated
+666,nomadic,diplomatic,pantheistic,80105,5355,331,lazy,average,weak,malefic forces,ruins
+667,nomadic,diplomatic,pagan,84583,8224,821,urban,flourishing,strong,mercenary traditions,insignificant
+668,feudal,businessperson,pantheistic,4932,6142,849,industrious,poor,strong,access to precious metals,assimilated
+669,tribal,shadow,shamanic,5142,8635,170,docile,poor,weak,heroic leader,assimilated
+670,nomadic,warmonger,demonic,24010,7772,699,lazy,poor,weak,hidden relics,empire
+671,nomadic,religious,pagan,72100,2873,585,lazy,average,strong,access to precious metals,assimilated
+672,republic,shadow,pantheistic,16127,5629,450,docile,average,weak,powerful horses,assimilated
+673,tribal,businessperson,pantheistic,48900,9743,47,urban,rich,average,hidden relics,center of learning
+674,feudal,businessperson,pagan,21039,8581,556,lazy,rich,average,hidden relics,empire
+675,nomadic,warmonger,dualistic,36445,74,822,industrious,destitute,weak,powerful horses,regional power
+676,tribal,businessperson,pantheistic,8706,6097,317,agitators,average,weak,mercenary traditions,empire
+677,feudal,warmonger,dualistic,95953,9389,872,industrious,poor,weak,heroic leader,center of learning
+678,tribal,warmonger,dualistic,99597,4565,852,docile,poor,weak,mercenary traditions,minor vassal
+679,nomadic,shadow,shamanic,235,8759,691,lazy,average,strong,heroic leader,center of learning
+680,feudal,warmonger,dualistic,9997,8393,312,agitators,average,average,powerful horses,regional power
+681,republic,diplomatic,shamanic,80280,9082,951,docile,rich,strong,powerful horses,insignificant
+682,tribal,businessperson,shamanic,65235,8168,299,industrious,rich,strong,access to precious metals,empire
+683,republic,warmonger,dualistic,70283,5963,629,agrarian,destitute,average,malefic forces,minor vassal
+684,feudal,shadow,pagan,20026,5586,509,lazy,destitute,average,powerful horses,regional power
+685,republic,shadow,demonic,62463,2282,323,agitators,average,strong,malefic forces,empire
+686,feudal,religious,dualistic,99167,222,789,urban,rich,strong,heroic leader,insignificant
+687,feudal,religious,demonic,7345,4519,919,industrious,flourishing,strong,powerful horses,minor vassal
+688,nomadic,warmonger,pantheistic,31700,573,133,agrarian,rich,strong,heroic leader,regional power
+689,republic,shadow,demonic,89213,6351,26,urban,poor,average,mercenary traditions,minor vassal
+690,nomadic,diplomatic,dualistic,58359,2126,382,urban,flourishing,weak,access to precious metals,regional power
+691,tribal,shadow,pagan,16387,930,936,urban,rich,weak,access to precious metals,minor vassal
+692,nomadic,businessperson,demonic,3408,2529,289,docile,poor,weak,access to precious metals,minor vassal
+693,tribal,businessperson,demonic,57035,4210,601,urban,poor,weak,helped by the other side,assimilated
+694,nomadic,warmonger,pagan,58114,8458,823,docile,rich,strong,heroic leader,regional power
+695,nomadic,warmonger,pagan,70437,3153,166,docile,flourishing,strong,powerful horses,empire
+696,nomadic,shadow,demonic,43977,2130,803,lazy,poor,strong,powerful horses,insignificant
+697,feudal,religious,pagan,36122,1869,421,agitators,flourishing,weak,helped by the other side,ruins
+698,tribal,religious,pagan,12672,3315,553,agrarian,rich,strong,mercenary traditions,insignificant
+699,nomadic,diplomatic,pantheistic,71137,5648,410,agitators,average,weak,malefic forces,empire
+700,republic,religious,demonic,43481,8449,411,agitators,poor,average,heroic leader,empire
+701,feudal,diplomatic,shamanic,71880,5756,924,agitators,average,average,hidden relics,ruins
+702,feudal,diplomatic,pagan,29614,2602,285,lazy,flourishing,weak,powerful horses,insignificant
+703,republic,religious,pantheistic,51361,5358,109,agrarian,rich,weak,hidden relics,assimilated
+704,nomadic,shadow,demonic,45785,3338,59,agrarian,poor,weak,heroic leader,center of learning
+705,feudal,diplomatic,dualistic,24146,3884,782,docile,poor,average,malefic forces,empire
+706,nomadic,businessperson,shamanic,97974,7932,435,agitators,flourishing,strong,access to precious metals,regional power
+707,feudal,religious,pantheistic,99454,3869,461,agrarian,rich,strong,heroic leader,empire
+708,tribal,shadow,demonic,51965,8659,861,docile,flourishing,strong,access to precious metals,regional power
+709,nomadic,religious,demonic,81791,9992,352,agrarian,poor,weak,access to precious metals,insignificant
+710,feudal,warmonger,pagan,56953,1300,668,agrarian,poor,weak,powerful horses,minor vassal
+711,feudal,warmonger,demonic,8189,6436,105,agitators,flourishing,average,powerful horses,center of learning
+712,republic,shadow,demonic,83827,1625,237,agrarian,rich,average,access to precious metals,assimilated
+713,tribal,diplomatic,shamanic,31739,7705,781,agitators,destitute,weak,powerful horses,center of learning
+714,republic,businessperson,demonic,84106,3433,842,agrarian,average,average,access to precious metals,empire
+715,republic,businessperson,pagan,71550,7237,942,industrious,destitute,weak,access to precious metals,minor vassal
+716,republic,shadow,shamanic,18376,605,706,agrarian,poor,average,mercenary traditions,regional power
+717,nomadic,religious,demonic,70008,3612,274,urban,rich,strong,helped by the other side,assimilated
+718,republic,businessperson,demonic,5273,3382,546,industrious,destitute,weak,malefic forces,empire
+719,feudal,shadow,pantheistic,52829,5204,534,agitators,destitute,average,heroic leader,empire
+720,feudal,diplomatic,demonic,69184,4407,320,urban,flourishing,weak,hidden relics,minor vassal
+721,republic,shadow,dualistic,99216,1832,792,lazy,average,strong,heroic leader,assimilated
+722,tribal,religious,pantheistic,85503,5826,883,industrious,average,weak,powerful horses,assimilated
+723,tribal,diplomatic,demonic,56752,9820,558,agitators,poor,weak,heroic leader,empire
+724,tribal,businessperson,demonic,67678,2291,407,agrarian,flourishing,average,mercenary traditions,ruins
+725,feudal,businessperson,dualistic,38812,1850,915,industrious,rich,weak,malefic forces,center of learning
+726,nomadic,businessperson,pantheistic,73897,2906,496,agitators,destitute,average,malefic forces,assimilated
+727,republic,warmonger,pantheistic,36286,5433,796,urban,rich,strong,access to precious metals,empire
+728,feudal,businessperson,shamanic,79932,432,538,urban,average,average,mercenary traditions,minor vassal
+729,nomadic,warmonger,pagan,88819,8178,422,industrious,rich,weak,heroic leader,insignificant
+730,republic,religious,shamanic,2525,3505,30,agitators,rich,average,hidden relics,empire
+731,tribal,businessperson,pagan,36956,9600,168,lazy,poor,average,malefic forces,minor vassal
+732,tribal,religious,pagan,11448,7446,259,docile,flourishing,weak,malefic forces,center of learning
+733,feudal,shadow,dualistic,94703,4964,120,urban,flourishing,average,malefic forces,ruins
+734,nomadic,businessperson,pantheistic,76645,2933,534,urban,destitute,average,malefic forces,empire
+735,republic,businessperson,demonic,69056,3493,3,urban,average,average,heroic leader,minor vassal
+736,republic,diplomatic,demonic,63589,4667,723,agrarian,average,average,malefic forces,insignificant
+737,nomadic,businessperson,shamanic,19543,1847,787,agitators,rich,strong,malefic forces,minor vassal
+738,nomadic,warmonger,pantheistic,19120,6239,243,lazy,average,strong,malefic forces,ruins
+739,republic,businessperson,dualistic,39010,3522,989,lazy,average,strong,mercenary traditions,center of learning
+740,nomadic,businessperson,dualistic,79650,1895,382,industrious,average,strong,access to precious metals,assimilated
+741,nomadic,shadow,dualistic,36005,8402,893,docile,rich,average,mercenary traditions,ruins
+742,tribal,warmonger,pagan,91589,6249,300,industrious,poor,weak,malefic forces,insignificant
+743,feudal,religious,pagan,15988,2327,40,agrarian,poor,weak,malefic forces,insignificant
+744,nomadic,diplomatic,shamanic,92828,418,891,agrarian,poor,weak,malefic forces,ruins
+745,tribal,warmonger,shamanic,54634,967,481,lazy,flourishing,average,helped by the other side,regional power
+746,feudal,warmonger,shamanic,77478,4772,486,agrarian,destitute,weak,helped by the other side,minor vassal
+747,republic,diplomatic,pantheistic,81966,3375,489,agitators,flourishing,weak,hidden relics,insignificant
+748,republic,religious,demonic,87086,187,567,agitators,destitute,strong,malefic forces,regional power
+749,tribal,warmonger,shamanic,56211,5359,409,industrious,average,weak,mercenary traditions,empire
+750,republic,warmonger,dualistic,17640,5074,847,agitators,rich,average,helped by the other side,regional power
+751,tribal,religious,pagan,37567,321,648,agrarian,average,average,heroic leader,insignificant
+752,nomadic,businessperson,shamanic,39622,5730,95,docile,rich,average,powerful horses,minor vassal
+753,republic,warmonger,pantheistic,92373,7815,902,lazy,average,strong,mercenary traditions,minor vassal
+754,tribal,businessperson,pantheistic,68143,607,153,lazy,average,strong,malefic forces,insignificant
+755,tribal,diplomatic,pagan,32703,7110,191,industrious,average,strong,hidden relics,empire
+756,tribal,diplomatic,pagan,72096,7525,324,industrious,destitute,average,hidden relics,minor vassal
+757,republic,warmonger,shamanic,51626,8581,211,agrarian,rich,average,heroic leader,ruins
+758,republic,businessperson,dualistic,57890,1251,562,industrious,flourishing,strong,mercenary traditions,center of learning
+759,feudal,businessperson,pagan,66575,2879,250,lazy,destitute,average,hidden relics,empire
+760,republic,warmonger,demonic,30265,2000,971,urban,flourishing,strong,hidden relics,assimilated
+761,nomadic,warmonger,shamanic,32334,9159,179,lazy,poor,strong,malefic forces,minor vassal
+762,tribal,warmonger,pagan,58265,1006,89,urban,flourishing,average,helped by the other side,insignificant
+763,tribal,diplomatic,dualistic,18456,775,935,docile,flourishing,average,malefic forces,center of learning
+764,feudal,shadow,pantheistic,40308,8224,164,agitators,destitute,average,malefic forces,insignificant
+765,tribal,diplomatic,pantheistic,77673,4212,780,urban,poor,weak,hidden relics,regional power
+766,feudal,shadow,dualistic,84882,2032,119,lazy,flourishing,weak,helped by the other side,ruins
+767,nomadic,diplomatic,pantheistic,32060,6150,25,agrarian,destitute,strong,powerful horses,ruins
+768,feudal,diplomatic,pantheistic,59000,1705,153,agitators,poor,average,malefic forces,empire
+769,nomadic,businessperson,demonic,53492,5406,575,urban,average,strong,heroic leader,empire
+770,republic,businessperson,shamanic,63224,6405,759,urban,poor,average,malefic forces,center of learning
+771,republic,businessperson,demonic,51551,832,502,agrarian,rich,strong,access to precious metals,minor vassal
+772,feudal,shadow,dualistic,18348,8235,787,agitators,flourishing,weak,hidden relics,assimilated
+773,feudal,religious,pagan,70041,6916,519,industrious,rich,strong,hidden relics,regional power
+774,tribal,businessperson,dualistic,49757,9475,615,agrarian,poor,average,mercenary traditions,regional power
+775,nomadic,shadow,pagan,40341,8367,993,agrarian,flourishing,average,access to precious metals,assimilated
+776,nomadic,businessperson,shamanic,30050,2373,63,lazy,flourishing,weak,powerful horses,insignificant
+777,republic,businessperson,shamanic,45030,7099,621,agrarian,average,strong,hidden relics,insignificant
+778,feudal,diplomatic,pantheistic,40441,8683,411,urban,rich,average,mercenary traditions,empire
+779,nomadic,businessperson,shamanic,11456,2830,647,docile,rich,weak,powerful horses,center of learning
+780,tribal,diplomatic,demonic,94575,4784,124,docile,poor,weak,access to precious metals,empire
+781,nomadic,religious,pantheistic,98527,5100,579,urban,average,strong,mercenary traditions,empire
+782,tribal,shadow,pagan,74786,7452,459,lazy,average,weak,hidden relics,minor vassal
+783,republic,diplomatic,pagan,74847,3228,175,urban,average,average,mercenary traditions,empire
+784,tribal,businessperson,shamanic,76524,589,196,industrious,flourishing,average,malefic forces,insignificant
+785,republic,businessperson,shamanic,49853,3303,484,urban,average,average,mercenary traditions,minor vassal
+786,feudal,religious,shamanic,30885,9839,862,agrarian,rich,strong,helped by the other side,ruins
+787,republic,diplomatic,pantheistic,11714,7016,86,urban,destitute,strong,helped by the other side,insignificant
+788,tribal,religious,pantheistic,46436,9371,381,lazy,flourishing,weak,hidden relics,ruins
+789,nomadic,religious,demonic,84785,2609,110,agitators,destitute,average,powerful horses,insignificant
+790,feudal,diplomatic,pagan,75221,7091,741,urban,poor,weak,mercenary traditions,center of learning
+791,tribal,diplomatic,shamanic,59446,5177,49,docile,flourishing,average,helped by the other side,assimilated
+792,republic,warmonger,dualistic,73648,2531,848,industrious,poor,strong,access to precious metals,minor vassal
+793,tribal,religious,demonic,73523,9641,18,lazy,rich,weak,powerful horses,assimilated
+794,republic,shadow,demonic,35352,7398,732,lazy,destitute,strong,helped by the other side,regional power
+795,tribal,shadow,shamanic,36234,5830,365,agitators,destitute,strong,powerful horses,regional power
+796,nomadic,religious,pantheistic,56840,326,307,lazy,rich,average,heroic leader,insignificant
+797,republic,religious,dualistic,59282,7259,448,agrarian,destitute,weak,hidden relics,empire
+798,nomadic,shadow,dualistic,76321,1658,330,urban,average,strong,powerful horses,regional power
+799,tribal,diplomatic,pantheistic,99511,8036,864,lazy,average,strong,hidden relics,regional power
+800,republic,shadow,demonic,86855,6372,742,industrious,poor,strong,malefic forces,ruins
+801,feudal,diplomatic,demonic,44702,6355,493,urban,rich,strong,access to precious metals,empire
+802,republic,businessperson,pantheistic,96493,2476,431,urban,destitute,strong,mercenary traditions,ruins
+803,nomadic,shadow,pantheistic,51577,6945,575,industrious,rich,average,access to precious metals,minor vassal
+804,tribal,shadow,pantheistic,44759,750,218,lazy,average,strong,malefic forces,empire
+805,feudal,religious,pagan,56310,8911,554,urban,average,average,access to precious metals,minor vassal
+806,feudal,shadow,dualistic,33798,7542,87,docile,flourishing,average,powerful horses,insignificant
+807,nomadic,businessperson,demonic,50773,4231,154,agitators,poor,weak,mercenary traditions,ruins
+808,feudal,businessperson,shamanic,89933,3629,987,industrious,average,strong,malefic forces,regional power
+809,feudal,religious,dualistic,20611,7370,747,industrious,destitute,average,helped by the other side,minor vassal
+810,feudal,warmonger,pantheistic,55219,9645,859,agrarian,average,weak,malefic forces,minor vassal
+811,feudal,businessperson,demonic,88269,6123,80,agrarian,poor,average,malefic forces,insignificant
+812,tribal,warmonger,shamanic,71174,3619,116,urban,destitute,strong,hidden relics,ruins
+813,republic,diplomatic,pantheistic,91040,2223,805,urban,flourishing,average,heroic leader,minor vassal
+814,republic,warmonger,pantheistic,28066,5419,678,urban,average,average,access to precious metals,regional power
+815,republic,businessperson,dualistic,6925,7738,943,agitators,destitute,weak,mercenary traditions,minor vassal
+816,feudal,shadow,shamanic,67610,1740,994,agitators,average,weak,powerful horses,ruins
+817,republic,businessperson,pagan,69646,9674,990,industrious,destitute,strong,helped by the other side,empire
+818,feudal,diplomatic,dualistic,66678,9709,109,lazy,poor,strong,malefic forces,regional power
+819,nomadic,warmonger,dualistic,60951,8518,908,lazy,poor,average,mercenary traditions,assimilated
+820,feudal,shadow,shamanic,30912,550,966,agitators,poor,strong,malefic forces,insignificant
+821,republic,diplomatic,dualistic,30225,6714,819,agrarian,destitute,average,mercenary traditions,ruins
+822,feudal,warmonger,dualistic,43949,3113,22,industrious,poor,strong,powerful horses,center of learning
+823,republic,warmonger,dualistic,86043,3021,778,lazy,rich,strong,hidden relics,regional power
+824,feudal,businessperson,shamanic,68784,9398,272,industrious,destitute,strong,mercenary traditions,regional power
+825,feudal,shadow,demonic,22821,8853,523,docile,average,weak,helped by the other side,center of learning
+826,nomadic,businessperson,pantheistic,76794,3237,426,industrious,destitute,weak,mercenary traditions,center of learning
+827,tribal,religious,shamanic,65358,6184,628,docile,flourishing,weak,heroic leader,assimilated
+828,tribal,warmonger,shamanic,4595,6784,228,agitators,average,average,malefic forces,empire
+829,feudal,businessperson,shamanic,54249,8513,59,industrious,rich,weak,powerful horses,ruins
+830,feudal,religious,dualistic,2144,5064,210,urban,poor,strong,helped by the other side,ruins
+831,feudal,warmonger,demonic,26220,9874,531,lazy,average,weak,helped by the other side,empire
+832,nomadic,diplomatic,pagan,18821,4410,396,urban,rich,strong,hidden relics,regional power
+833,nomadic,businessperson,demonic,24049,6920,372,industrious,average,average,helped by the other side,regional power
+834,tribal,shadow,pantheistic,16504,3155,238,agrarian,rich,weak,powerful horses,empire
+835,republic,shadow,pantheistic,8975,6838,18,agitators,average,average,helped by the other side,ruins
+836,republic,religious,demonic,56937,45,86,industrious,average,weak,malefic forces,empire
+837,feudal,religious,pagan,81928,7335,967,industrious,poor,weak,malefic forces,minor vassal
+838,republic,warmonger,pantheistic,52126,4794,994,docile,poor,weak,heroic leader,ruins
+839,nomadic,religious,pagan,18676,7176,889,lazy,rich,average,powerful horses,insignificant
+840,republic,shadow,shamanic,4488,8263,643,urban,poor,strong,hidden relics,center of learning
+841,republic,warmonger,dualistic,24611,2476,114,docile,flourishing,strong,helped by the other side,assimilated
+842,nomadic,diplomatic,dualistic,66403,5783,550,industrious,destitute,weak,mercenary traditions,assimilated
+843,republic,shadow,dualistic,44291,6680,8,docile,poor,average,mercenary traditions,empire
+844,tribal,businessperson,pagan,38789,2892,950,agrarian,average,average,heroic leader,empire
+845,tribal,warmonger,dualistic,95671,3554,709,industrious,flourishing,average,heroic leader,empire
+846,nomadic,businessperson,shamanic,12676,8069,726,industrious,average,strong,hidden relics,empire
+847,tribal,religious,pagan,17467,9830,128,agrarian,destitute,average,hidden relics,empire
+848,nomadic,shadow,pantheistic,90321,2190,972,lazy,destitute,average,hidden relics,center of learning
+849,republic,diplomatic,pantheistic,52689,5003,556,lazy,rich,strong,heroic leader,ruins
+850,tribal,businessperson,pantheistic,96786,1069,977,industrious,average,strong,access to precious metals,center of learning
+851,feudal,religious,pagan,11933,6460,377,industrious,flourishing,average,heroic leader,assimilated
+852,republic,diplomatic,pantheistic,14303,2849,949,lazy,flourishing,weak,heroic leader,ruins
+853,tribal,businessperson,pantheistic,35055,1339,43,urban,destitute,weak,mercenary traditions,insignificant
+854,feudal,shadow,shamanic,54591,8162,222,industrious,flourishing,weak,hidden relics,center of learning
+855,republic,warmonger,shamanic,99331,3947,36,agitators,rich,average,heroic leader,assimilated
+856,tribal,shadow,shamanic,37072,8926,958,urban,destitute,weak,mercenary traditions,assimilated
+857,feudal,religious,dualistic,51898,350,680,agitators,poor,average,powerful horses,empire
+858,tribal,shadow,pantheistic,20538,1711,357,docile,poor,average,malefic forces,ruins
+859,feudal,religious,pantheistic,79644,402,268,agitators,rich,weak,hidden relics,empire
+860,tribal,religious,pagan,38573,7870,368,agrarian,flourishing,weak,malefic forces,regional power
+861,republic,warmonger,pantheistic,21899,2778,76,docile,flourishing,weak,malefic forces,empire
+862,feudal,warmonger,shamanic,40724,6210,418,docile,flourishing,strong,hidden relics,empire
+863,tribal,shadow,demonic,7629,3270,78,agitators,poor,strong,powerful horses,assimilated
+864,feudal,religious,demonic,31928,8217,889,urban,flourishing,weak,malefic forces,insignificant
+865,feudal,religious,shamanic,81341,7330,703,agrarian,average,average,powerful horses,minor vassal
+866,nomadic,shadow,pagan,67191,8041,754,docile,flourishing,weak,heroic leader,assimilated
+867,tribal,shadow,shamanic,8423,8452,585,industrious,poor,strong,helped by the other side,ruins
+868,feudal,religious,pagan,34165,1955,146,industrious,rich,weak,access to precious metals,assimilated
+869,tribal,warmonger,pagan,86645,1473,797,docile,average,average,malefic forces,center of learning
+870,republic,shadow,dualistic,73150,2008,276,industrious,poor,weak,malefic forces,minor vassal
+871,tribal,warmonger,pagan,99324,1510,772,urban,average,average,heroic leader,center of learning
+872,republic,warmonger,dualistic,15814,1832,119,docile,poor,average,malefic forces,assimilated
+873,feudal,religious,dualistic,13332,4324,457,docile,flourishing,average,access to precious metals,regional power
+874,tribal,warmonger,pagan,587,6434,45,lazy,average,weak,hidden relics,minor vassal
+875,feudal,diplomatic,pagan,37733,4264,537,industrious,poor,weak,mercenary traditions,empire
+876,nomadic,warmonger,demonic,36863,2442,145,lazy,destitute,strong,powerful horses,assimilated
+877,republic,businessperson,shamanic,55151,7087,234,industrious,destitute,average,access to precious metals,ruins
+878,republic,shadow,demonic,61852,2929,638,lazy,flourishing,average,powerful horses,empire
+879,tribal,diplomatic,pantheistic,70412,2266,917,agrarian,destitute,strong,access to precious metals,insignificant
+880,tribal,warmonger,demonic,47996,9395,819,lazy,average,weak,access to precious metals,empire
+881,feudal,religious,pagan,63163,5616,364,agrarian,destitute,strong,malefic forces,assimilated
+882,feudal,shadow,pantheistic,45527,9717,641,agrarian,destitute,strong,powerful horses,regional power
+883,feudal,religious,demonic,30487,3646,47,docile,flourishing,weak,hidden relics,insignificant
+884,nomadic,businessperson,shamanic,17196,7331,617,lazy,flourishing,strong,mercenary traditions,empire
+885,republic,warmonger,shamanic,65689,9727,948,industrious,rich,strong,access to precious metals,insignificant
+886,republic,diplomatic,dualistic,81581,3565,494,industrious,rich,strong,heroic leader,empire
+887,republic,businessperson,shamanic,92636,5122,174,agitators,average,average,access to precious metals,ruins
+888,feudal,diplomatic,dualistic,55355,7436,359,agitators,poor,average,malefic forces,regional power
+889,republic,shadow,dualistic,53395,4824,672,urban,destitute,strong,heroic leader,regional power
+890,nomadic,religious,pagan,53328,5003,253,agrarian,destitute,weak,mercenary traditions,insignificant
+891,nomadic,warmonger,pagan,59659,4494,345,docile,average,weak,malefic forces,regional power
+892,republic,businessperson,dualistic,41343,152,285,agitators,poor,strong,access to precious metals,center of learning
+893,feudal,diplomatic,demonic,47549,8746,759,docile,poor,strong,heroic leader,insignificant
+894,nomadic,religious,shamanic,4790,7590,845,lazy,rich,strong,helped by the other side,ruins
+895,republic,shadow,shamanic,11093,2123,750,industrious,flourishing,weak,helped by the other side,regional power
+896,feudal,shadow,shamanic,89744,1805,687,agrarian,average,average,hidden relics,minor vassal
+897,feudal,religious,dualistic,98777,1129,3,agrarian,destitute,weak,malefic forces,assimilated
+898,nomadic,shadow,pagan,20339,6109,61,industrious,poor,average,access to precious metals,insignificant
+899,tribal,religious,dualistic,50921,9993,271,lazy,average,strong,helped by the other side,ruins
+900,nomadic,warmonger,pantheistic,39496,3678,831,agitators,average,average,access to precious metals,ruins
+901,tribal,shadow,pagan,93737,7051,178,docile,rich,average,mercenary traditions,empire
+902,feudal,warmonger,pagan,68192,8203,610,lazy,average,average,helped by the other side,center of learning
+903,tribal,businessperson,dualistic,60401,1583,264,agrarian,average,weak,malefic forces,empire
+904,tribal,diplomatic,shamanic,70212,5208,908,docile,poor,average,mercenary traditions,empire
+905,feudal,warmonger,shamanic,75264,2800,397,agrarian,destitute,average,hidden relics,assimilated
+906,nomadic,businessperson,pagan,91695,2112,608,industrious,destitute,weak,malefic forces,minor vassal
+907,tribal,shadow,dualistic,10606,4036,118,docile,destitute,strong,malefic forces,minor vassal
+908,feudal,warmonger,pantheistic,68943,6234,617,agrarian,destitute,average,access to precious metals,insignificant
+909,feudal,businessperson,demonic,97329,3832,480,urban,flourishing,strong,hidden relics,insignificant
+910,nomadic,shadow,demonic,31855,310,841,docile,poor,average,hidden relics,regional power
+911,republic,businessperson,pantheistic,20537,519,640,lazy,rich,average,access to precious metals,empire
+912,feudal,diplomatic,dualistic,98673,9857,7,urban,rich,weak,malefic forces,minor vassal
+913,feudal,religious,pagan,65942,8726,130,agitators,destitute,average,malefic forces,center of learning
+914,nomadic,diplomatic,dualistic,49631,5206,260,agrarian,average,strong,hidden relics,empire
+915,nomadic,diplomatic,dualistic,7548,5448,896,agitators,rich,strong,malefic forces,assimilated
+916,republic,shadow,pantheistic,93683,8792,428,urban,destitute,strong,heroic leader,empire
+917,feudal,religious,shamanic,69258,2157,121,agitators,rich,strong,powerful horses,ruins
+918,feudal,warmonger,demonic,44183,4463,669,agrarian,poor,strong,access to precious metals,assimilated
+919,nomadic,warmonger,shamanic,65705,3221,827,industrious,destitute,average,malefic forces,assimilated
+920,republic,diplomatic,dualistic,33629,8264,861,agrarian,destitute,average,access to precious metals,insignificant
+921,nomadic,diplomatic,shamanic,44813,356,767,agitators,rich,weak,helped by the other side,regional power
+922,feudal,warmonger,pantheistic,60953,7706,402,urban,destitute,average,hidden relics,minor vassal
+923,feudal,businessperson,shamanic,64585,7006,722,agrarian,rich,weak,access to precious metals,regional power
+924,feudal,warmonger,pagan,79981,7263,249,industrious,poor,average,helped by the other side,regional power
+925,republic,shadow,pagan,50818,9179,275,industrious,poor,weak,access to precious metals,assimilated
+926,tribal,diplomatic,dualistic,14031,2248,894,docile,average,weak,heroic leader,regional power
+927,republic,religious,demonic,2738,1248,873,urban,flourishing,weak,hidden relics,insignificant
+928,republic,shadow,pantheistic,1659,2179,887,lazy,flourishing,weak,mercenary traditions,regional power
+929,tribal,businessperson,pagan,95285,9096,743,docile,average,strong,mercenary traditions,empire
+930,republic,shadow,pantheistic,82755,8703,735,docile,average,weak,powerful horses,minor vassal
+931,nomadic,shadow,pagan,36142,2892,45,docile,destitute,average,access to precious metals,insignificant
+932,tribal,shadow,demonic,73436,9745,687,industrious,poor,average,helped by the other side,assimilated
+933,tribal,businessperson,demonic,93128,465,758,agrarian,destitute,average,helped by the other side,ruins
+934,republic,diplomatic,shamanic,23130,4828,365,agitators,average,weak,malefic forces,assimilated
+935,feudal,diplomatic,shamanic,251,8208,783,lazy,flourishing,average,helped by the other side,assimilated
+936,nomadic,religious,pantheistic,75289,4541,222,agrarian,poor,strong,heroic leader,empire
+937,republic,businessperson,pagan,1518,3504,600,agitators,flourishing,strong,hidden relics,empire
+938,republic,shadow,pagan,36620,3343,28,agitators,destitute,strong,access to precious metals,ruins
+939,nomadic,religious,pagan,6913,2129,530,urban,flourishing,strong,malefic forces,ruins
+940,feudal,businessperson,demonic,87312,6853,540,industrious,average,average,mercenary traditions,regional power
+941,republic,businessperson,pagan,69747,1717,982,urban,average,average,malefic forces,insignificant
+942,nomadic,shadow,demonic,51569,4580,701,lazy,poor,weak,hidden relics,empire
+943,feudal,religious,pagan,7363,8517,892,agrarian,rich,average,powerful horses,minor vassal
+944,republic,diplomatic,shamanic,63350,8651,769,lazy,average,strong,powerful horses,minor vassal
+945,republic,businessperson,pantheistic,72171,6665,264,agitators,destitute,weak,powerful horses,empire
+946,republic,warmonger,pantheistic,98991,3980,385,agrarian,poor,weak,access to precious metals,regional power
+947,feudal,shadow,dualistic,84820,7476,712,agrarian,flourishing,weak,malefic forces,center of learning
+948,nomadic,diplomatic,dualistic,68895,6685,339,lazy,flourishing,average,helped by the other side,insignificant
+949,nomadic,warmonger,shamanic,83356,958,916,docile,average,strong,helped by the other side,empire
+950,tribal,diplomatic,demonic,12425,3920,812,agrarian,destitute,weak,hidden relics,assimilated
+951,feudal,businessperson,pagan,33768,2477,334,agitators,destitute,average,powerful horses,empire
+952,feudal,shadow,pagan,69028,1091,20,industrious,rich,strong,malefic forces,assimilated
+953,feudal,diplomatic,demonic,29578,5472,923,industrious,rich,average,helped by the other side,insignificant
+954,nomadic,religious,pagan,36076,1908,928,lazy,destitute,strong,helped by the other side,ruins
+955,feudal,religious,dualistic,12150,1263,265,lazy,destitute,strong,hidden relics,regional power
+956,feudal,diplomatic,demonic,49542,6339,669,urban,rich,strong,malefic forces,empire
+957,tribal,shadow,pantheistic,81273,2187,81,docile,destitute,weak,heroic leader,insignificant
+958,nomadic,shadow,pantheistic,51664,973,51,industrious,average,strong,mercenary traditions,regional power
+959,nomadic,shadow,pagan,20658,2300,276,docile,average,average,mercenary traditions,center of learning
+960,tribal,shadow,pagan,21138,177,347,urban,poor,strong,hidden relics,regional power
+961,nomadic,warmonger,shamanic,49912,2120,423,agrarian,rich,average,powerful horses,minor vassal
+962,nomadic,businessperson,pantheistic,81663,4220,321,lazy,destitute,weak,mercenary traditions,ruins
+963,nomadic,shadow,pagan,28402,9552,129,industrious,average,weak,malefic forces,regional power
+964,tribal,shadow,demonic,23633,7068,14,docile,destitute,weak,heroic leader,insignificant
+965,republic,shadow,pantheistic,83935,5022,90,docile,poor,strong,hidden relics,assimilated
+966,nomadic,diplomatic,dualistic,77325,3746,211,agitators,average,average,mercenary traditions,insignificant
+967,tribal,shadow,shamanic,76411,1434,705,docile,poor,weak,mercenary traditions,empire
+968,nomadic,warmonger,pantheistic,5264,3206,738,industrious,poor,average,mercenary traditions,regional power
+969,feudal,religious,shamanic,32234,6298,646,docile,average,weak,mercenary traditions,regional power
+970,nomadic,diplomatic,pagan,71348,1429,666,lazy,average,average,powerful horses,minor vassal
+971,republic,shadow,shamanic,8686,9624,412,agitators,rich,average,mercenary traditions,empire
+972,nomadic,diplomatic,pantheistic,31544,6906,731,lazy,flourishing,strong,helped by the other side,center of learning
+973,tribal,religious,shamanic,35230,5066,999,lazy,destitute,average,malefic forces,ruins
+974,feudal,shadow,dualistic,54980,9204,117,agrarian,poor,average,hidden relics,center of learning
+975,feudal,shadow,shamanic,86481,7383,689,industrious,destitute,average,malefic forces,ruins
+976,republic,religious,demonic,56479,9294,774,docile,average,strong,access to precious metals,assimilated
+977,feudal,businessperson,shamanic,15504,6592,201,agitators,rich,weak,powerful horses,assimilated
+978,feudal,businessperson,pagan,26259,8738,405,lazy,average,average,access to precious metals,center of learning
+979,nomadic,warmonger,demonic,68572,4041,849,urban,flourishing,weak,access to precious metals,empire
+980,republic,diplomatic,pagan,26660,2008,719,industrious,average,weak,helped by the other side,regional power
+981,republic,shadow,demonic,72606,7427,571,urban,destitute,weak,helped by the other side,regional power
+982,tribal,businessperson,demonic,95905,5878,470,industrious,flourishing,strong,helped by the other side,ruins
+983,tribal,shadow,dualistic,26195,7972,867,urban,destitute,average,mercenary traditions,minor vassal
+984,tribal,diplomatic,dualistic,42187,9636,356,industrious,flourishing,weak,mercenary traditions,regional power
+985,tribal,warmonger,shamanic,96431,3247,711,urban,average,average,powerful horses,center of learning
+986,tribal,warmonger,shamanic,53024,3894,632,agitators,average,strong,access to precious metals,minor vassal
+987,tribal,diplomatic,dualistic,88953,9866,142,industrious,rich,weak,helped by the other side,assimilated
+988,republic,warmonger,shamanic,84385,9953,485,urban,poor,average,helped by the other side,ruins
+989,republic,warmonger,pantheistic,63264,2554,915,agitators,rich,weak,hidden relics,minor vassal
+990,nomadic,businessperson,dualistic,48108,3415,303,agitators,average,average,powerful horses,assimilated
+991,nomadic,warmonger,shamanic,77781,8369,123,industrious,rich,strong,powerful horses,ruins
+992,feudal,diplomatic,pagan,32274,4270,751,docile,average,weak,access to precious metals,minor vassal
+993,feudal,shadow,demonic,51816,9726,59,agitators,destitute,average,mercenary traditions,minor vassal
+994,nomadic,shadow,pagan,57115,3554,491,agrarian,rich,weak,powerful horses,ruins
+995,feudal,businessperson,pantheistic,11804,5066,672,urban,flourishing,average,helped by the other side,empire
+996,tribal,warmonger,pagan,8675,6843,138,docile,flourishing,weak,heroic leader,ruins
+997,nomadic,warmonger,shamanic,90556,6520,289,lazy,poor,average,heroic leader,minor vassal
+998,nomadic,businessperson,pagan,1131,6693,168,industrious,poor,strong,hidden relics,insignificant
+999,feudal,warmonger,pagan,47867,5219,863,urban,rich,average,access to precious metals,empire

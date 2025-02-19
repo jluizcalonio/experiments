@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Meu Chatbot</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <h1>Converse com o Chatbot</h1>
+    <div id="conversa">
+        <!-- As mensagens da conversa serão exibidas aqui -->
+    </div>
+    <input type="text" id="mensagem" placeholder="Digite sua mensagem..." required onkeydown="enviarMensagem(event)">
+<button>Enviar</button>
+
+<script>
+    function enviarMensagem(event) {
+        if (event.keyCode === 13) { // Verifica se a tecla pressionada é "Enter"
+            var mensagem = $('#mensagem').val();
+            $('#conversa').append('<p><strong>Você:</strong> ' + mensagem + '</p>');
+            $('#mensagem').val('');
+            $.post("/conversa", { mensagem: mensagem }, function(data) {
+                $('#conversa').append('<p><strong>Chatbot:</strong> ' + data + '</p>');
+            });
+        }
+    }
+</script>
+</body>
+</html>

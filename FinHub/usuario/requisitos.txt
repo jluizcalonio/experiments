@@ -1,0 +1,35 @@
+https://chat.openai.com/c/f7302629-6651-491a-a666-bb435c489e89
+
+Visão Geral do Sistema Bancário - Requisitos Principais:
+
+Cadastro de Usuários:
+Implementar um processo de registro seguro para os usuários, com verificação de identidade e informações essenciais.
+
+Segurança e Autenticação:
+Desenvolver medidas robustas de segurança, incluindo criptografia de dados, autenticação de dois fatores e monitoramento de atividades suspeitas.
+
+Gestão de Contas Bancárias:
+Permitir que os usuários criem, visualizem e gerenciem suas contas bancárias de maneira intuitiva, incluindo opções como contas correntes e poupanças.
+
+Histórico de Transações Detalhado:
+Registrar e exibir detalhes completos de transações, incluindo datas, valores, destinatários e categorias, proporcionando aos usuários uma visão completa de suas atividades financeiras.
+
+Notificações em Tempo Real:
+Implementar um sistema de notificações instantâneas para alertar os usuários sobre transações, saldos e atividades relevantes em suas contas.
+
+Integração com Métodos de Pagamento:
+Permitir que os usuários vinculem suas contas bancárias a métodos de pagamento comuns, facilitando transferências e pagamentos online.
+
+Assistência ao Cliente Eficiente:
+Integre um sistema de suporte ao cliente eficaz, incluindo opções como chat ao vivo, e-mails e tickets de suporte, para resolver rapidamente as dúvidas e problemas dos usuários.
+
+Testes Rigorosos e Simulações:
+Realizar testes extensivos para garantir a estabilidade do sistema, simular cenários realistas e garantir a integridade dos dados dos usuários.
+
+CRIAR CONTA
+Geração aleatória e conta
+    def gerar_conta(self):
+        return ''.join(map(str, np.random.randint(low=0, high=9, size=6)))
+
+Mas é preciso tb verificar se essa conta não existe. Então, vc vai ter que validar o número
+verificando no banco de dados.

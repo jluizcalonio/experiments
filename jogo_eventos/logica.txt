@@ -1,0 +1,61 @@
+EVENTOS *********
+7 categorias
+3 POSITIVOS - Bons, muito bons, paradisíacos
+3 NEGATIVOS - Ruins, muito ruins, infernais
+1 NEUTRO
+
+EVENTOS - ATRIBUTOS *********
+Class Evento:
+self.descrição
+self.categoria
+self.intensidade
+self.mecanica
+
+Descrição: Bblablablabalbalbaal
+Categoria: Positivo / Negativo / Neutro
+Intensidade: 0 (Neutros) / 1 (Bons ou Ruins) / 2 (Muito B. ou R.) / 3 (Paradisíaco ou Infernal)
+Mecânica: Quanto irá tirar ou aumentar determinado atributo do char.
+
+
+EVENTOS - PROBABILIDADES *********
+Probabilidade de eventos neutros, bons ou ruins - 35
+Probabilidade de eventos muito bons ou muito ruins - 15
+Probabilidade de eventos paradisíacos ou infernais - 5
+[5, 15, 35, 35, 35, 15, 5]
+
+************************************************************************
+
+CLASS PERSONAGEM *********
+Atributos do char (string)
+self.nome = ""
+self.sexo = ""
+
+Atributos do char (int)
+self.constituicao = 100
+self.psique = 100
+self.destino = 100
+self.espirito = 100
+
+Estados do char (boolean)
+self.personagem_normal = True
+
+se const <= 0:
+self.personagem_morto = True
+self.personagem_normal = False
+Game over
+
+se psi <= 0:
+self.personagem_louco = True
+self.personagem_normal = False
+Perde o controle das ações, perde a agência
+
+se espir <= 0:
+self.personagem_escravizado = True
+self.personagem_normal = False
+Perde o controle das ações, perde a agência
+
+se destino <= 0:
+self.personagem_azarado = True
+self.personagem_normal = False
+Chances maiores de eventos negativos
+
