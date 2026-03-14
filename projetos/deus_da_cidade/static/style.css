@@ -1,0 +1,102 @@
+:root {
+  --bg: #10141b;
+  --panel: #1a2230;
+  --panel-soft: #202b3d;
+  --text: #e8ecf3;
+  --muted: #9ca9c2;
+  --accent: #88a2ff;
+  --danger: #c65353;
+  --ok: #68ad7d;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #162033, var(--bg));
+  color: var(--text);
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 22px;
+  border-bottom: 1px solid #2e3a4f;
+  background: rgba(11, 16, 25, 0.8);
+}
+.topbar h1 { margin: 0; }
+.topbar p { margin: 4px 0 0; color: var(--muted); }
+
+.new-game { display: flex; gap: 8px; }
+input, select, button {
+  background: var(--panel-soft);
+  color: var(--text);
+  border: 1px solid #344560;
+  border-radius: 6px;
+  padding: 8px;
+}
+button { cursor: pointer; }
+button:hover { border-color: var(--accent); }
+
+.layout {
+  padding: 14px;
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 14px;
+}
+.card {
+  background: rgba(26, 34, 48, 0.95);
+  border: 1px solid #2f3f59;
+  border-radius: 10px;
+  padding: 12px;
+}
+
+.map-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(120px, 1fr));
+  gap: 8px;
+}
+.district {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #3c4f6e;
+  min-height: 124px;
+}
+.district strong { display: block; margin-bottom: 6px; }
+.district .dominio { color: var(--accent); font-weight: 700; }
+.district .crise { color: #ffcb5d; }
+.district.player { border-color: var(--ok); box-shadow: inset 0 0 0 1px #468f5f; }
+.district.rival { border-color: var(--danger); }
+
+.side-panel { display: flex; flex-direction: column; gap: 14px; }
+.side-panel .card { display: flex; flex-direction: column; gap: 8px; }
+
+.bottom { grid-column: 1 / -1; }
+.split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  max-height: 220px;
+  overflow: auto;
+}
+li {
+  font-size: 0.92rem;
+  color: #d2d9e6;
+  border-left: 2px solid #3d5476;
+  padding-left: 8px;
+}
+
+@media (max-width: 1100px) {
+  .layout { grid-template-columns: 1fr; }
+  .split { grid-template-columns: 1fr; }
+}

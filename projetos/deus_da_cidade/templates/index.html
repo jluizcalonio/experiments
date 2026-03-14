@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deus da Cidade — Simulação Sandbox</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>Deus da Cidade</h1>
+        <p>Conflito de cultos, domínio territorial e narrativa emergente.</p>
+      </div>
+      <div class="new-game">
+        <input id="godName" placeholder="Nome do seu deus" value="Sua Divindade" />
+        <select id="sphereSelect">
+          {% for sphere in spheres %}
+          <option value="{{ sphere }}">{{ sphere }}</option>
+          {% endfor %}
+        </select>
+        <button id="newGameBtn">Novo Mundo</button>
+      </div>
+    </header>
+
+    <main class="layout">
+      <section class="map-panel card">
+        <h2>Mapa da Cidade</h2>
+        <div id="mapGrid" class="map-grid"></div>
+      </section>
+
+      <aside class="side-panel">
+        <section class="card">
+          <h3>Ações Divinas</h3>
+          <label>Bairro alvo</label>
+          <select id="districtSelect"></select>
+          <label>Meio de intervenção</label>
+          <select id="actionType">
+            {% for action in actions %}
+            <option value="{{ action }}">{{ action }}</option>
+            {% endfor %}
+          </select>
+          <label>Intensidade (<span id="intensityValue">12</span>)</label>
+          <input id="intensity" type="range" min="3" max="24" value="12" />
+          <button id="castActionBtn">Executar intervenção</button>
+        </section>
+
+        <section class="card" id="overview"></section>
+        <section class="card" id="requests"></section>
+      </aside>
+
+      <section class="bottom card">
+        <div class="split">
+          <div>
+            <h3>Crônica Viva</h3>
+            <ul id="logList"></ul>
+          </div>
+          <div>
+            <h3>Grimório (esfera atual)</h3>
+            <ul id="grimorioList"></ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
